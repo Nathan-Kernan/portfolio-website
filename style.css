@@ -42,6 +42,7 @@ hr {
     display: inline-block; /* Ensure transform works properly */
     font-size: 1rem; /* Adjust font size */
     font-weight: bold; /* Make the button text bold */
+    white-space: nowrap;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional shadow */
 }
 
@@ -284,12 +285,17 @@ nav ul li a:hover {
 
 .experience-header {
     color: black;
-    padding: 40px 0;
+    padding: 20px 0 30px;
     position: relative;
     display: flex; /* Enable Flexbox */
     align-items: center; /* Vertically align items */
     justify-content: space-between; /* Add space between the text and button */
-    gap: 20px; /* Optional: Add spacing between items */
+    flex-wrap: wrap;
+    gap: 16px; /* Optional: Add spacing between items */
+}
+
+.experience-header h1 {
+    line-height: 1.25;
 }
 
 .experience-icon i {
@@ -388,8 +394,8 @@ nav ul li a:hover {
 
 .about-stats {
     display: flex; /* Flexbox layout for stats */
-    gap: 20px; /* Add spacing between stats */
-    margin-bottom: 30px;
+    gap: 28px; /* Add spacing between stats */
+    margin-bottom: 24px;
 }
 
 .stat-item {
@@ -399,12 +405,15 @@ nav ul li a:hover {
 .stat-item h3 {
     font-size: 2rem;
     font-weight: bold;
-    margin-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 4px;
 }
 
 .stat-item p {
     font-size: 1rem;
-    opacity: 0.8; /* Slightly faded text */
+    opacity: 0.85; /* Slightly faded text */
+    margin-bottom: 0;
+    line-height: 1.4;
 }
 
 /* Education & Work Section */
@@ -869,7 +878,7 @@ footer .container {
     background-color: #f9f9f9;
 }
 
-.stat-item {
+.my-stack-grid .stat-item {
     margin-bottom: 2rem;
 }
 
@@ -983,7 +992,7 @@ footer .container {
 
     .about-stats {
         flex-direction: column; /* Stack stats vertically */
-        gap: 10px;
+        gap: 18px;
     }
 
     .home-hero,
@@ -1011,7 +1020,8 @@ footer .container {
         justify-content: center;
     }
 
-    .hero-actions .button {
+    .hero-actions .button,
+    .experience-header .button {
         margin: 0;
     }
 

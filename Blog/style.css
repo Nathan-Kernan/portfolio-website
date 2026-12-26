@@ -381,13 +381,14 @@ nav ul li a:hover {
 .blog-post .read-more-btn {
     align-self: flex-start;
     margin: 0 15px 18px;
-    padding: 9px 18px;
+    padding: 10px 16px;
     background-color: #007bff;
     color: #fff;
     border: none;
-    border-radius: 20px;
+    border-radius: 5px;
     font-size: 0.95rem;
     font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     cursor: pointer;
     transition: background-color 0.25s ease, transform 0.25s ease;
 }

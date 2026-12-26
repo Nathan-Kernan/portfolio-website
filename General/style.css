@@ -223,24 +223,27 @@ nav ul li a:hover {
 
 .about-stats {
     display: flex;
-    gap: 20px;
-    margin-bottom: 30px;
+    gap: 28px;
+    margin-bottom: 24px;
 }
 
 .stat-item {
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 0;
 }
 
 .stat-item h3 {
     font-size: 2rem;
     font-weight: bold;
-    margin-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 4px;
 }
 
 .stat-item p {
     font-size: 1rem;
-    opacity: 0.8;
+    opacity: 0.85;
+    margin-bottom: 0;
+    line-height: 1.4;
 }
 
 .stat-item .fa-solid {
@@ -275,6 +278,7 @@ nav ul li a:hover {
 .education-work h2 {
     font-size: 2rem;
     font-weight: bold;
+    line-height: 1.3;
 }
 
 .education-work-table h3 {
@@ -304,6 +308,8 @@ nav ul li a:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 12px;
 }
 
 .education-work-table i {
@@ -312,8 +318,11 @@ nav ul li a:hover {
 }
 
 .education-work-table .button {
-    padding: 4px 14px;
+    padding: 5px 14px;
     font-size: 0.85rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-left: 0;
 }
 
 /* Contact Section */
