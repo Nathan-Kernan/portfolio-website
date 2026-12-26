@@ -174,11 +174,15 @@ function renderBlog() {
   });
 }
 
+let lastFocusedElement = null;
+
 function openModal(index) {
   const post = BLOG_POSTS[index];
   if (!post) return;
 
+  lastFocusedElement = document.activeElement;
   const modal = document.getElementById('blog-modal');
+  const closeBtn = document.getElementById('blog-modal-close');
   document.getElementById('blog-modal-meta').textContent =
     `${post.date} · ${post.tags.map((t) => `#${t}`).join(' ')}`;
   document.getElementById('blog-modal-title').textContent = post.title;
@@ -188,12 +192,40 @@ function openModal(index) {
 
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
+  closeBtn.focus();
 }
 
 function closeModal() {
   const modal = document.getElementById('blog-modal');
+  if (!modal.classList.contains('open')) return;
   modal.classList.remove('open');
   modal.setAttribute('aria-hidden', 'true');
+  if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+    lastFocusedElement.focus();
+  }
+  lastFocusedElement = null;
+}
+
+function trapModalFocus(event) {
+  const modal = document.getElementById('blog-modal');
+  if (!modal.classList.contains('open') || event.key !== 'Tab') return;
+
+  const focusable = modal.querySelectorAll(
+    'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+  );
+  if (focusable.length === 0) return;
+
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey) {
+    if (document.activeElement === first || !modal.contains(document.activeElement)) {
+      event.preventDefault();
+      last.focus();
+    }
+  } else if (document.activeElement === last || !modal.contains(document.activeElement)) {
+    event.preventDefault();
+    first.focus();
+  }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -204,6 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') closeModal();
+    trapModalFocus(event);
   });
   renderBlog();
 });

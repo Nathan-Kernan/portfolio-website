@@ -1007,6 +1007,14 @@ footer .container {
         margin-top: 20px; /* Add spacing above the button */
     }
 
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-actions .button {
+        margin: 0;
+    }
+
     .about-image img {
         margin-left: 0;
         width: 100%;
