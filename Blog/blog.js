@@ -4,8 +4,7 @@ const BLOG_TAGS = [
   'Undercroft',
   'Everstead',
   'Warforged',
-  'Agent OS',
-  'DiscForge'
+  'Agent OS'
 ];
 
 const BLOG_POSTS = [
@@ -59,18 +58,6 @@ const BLOG_POSTS = [
     body: [
       'Undercroft is built around three pillars: hard 60 FPS on modest hardware, sharp visual clarity, and no perceptible load screens.',
       'Inside the editor, I am also designing Undercroft Studio workflows that keep every asset cleanly documented and Steam-ready.'
-    ]
-  },
-  {
-    date: 'Nov 22, 2026',
-    title: 'Automating Optical Disc Archiving with DiscForge',
-    tags: ['DiscForge'],
-    icon: 'fa-solid fa-compact-disc',
-    gradient: 'linear-gradient(135deg, #334155, #0f172a)',
-    excerpt:
-      'A Windows tray app and Python background pipeline for ripping, chunked encoding, subtitle OCR, and resource-aware publishing.',
-    body: [
-      'DiscForge automates optical disc archiving with FastAPI workers, FFmpeg chunked encoding, and a resource guard daemon that pauses heavy jobs automatically whenever I launch a game.'
     ]
   }
 ];
