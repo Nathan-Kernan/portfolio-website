@@ -506,8 +506,9 @@ footer .container {
     }
 
     .about-image {
-        max-width: 300px;
-        margin-bottom: 20px;
+        width: 100%;
+        max-width: 340px;
+        margin-bottom: 24px;
         margin-left: auto;
         margin-right: auto;
         text-align: center;
@@ -517,7 +518,8 @@ footer .container {
     .about-image img {
         margin: 0 auto;
         display: block;
-        max-width: 100%;
+        width: 100%;
+        max-width: 340px;
     }
 
     .about-text {

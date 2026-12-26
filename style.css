@@ -1005,8 +1005,9 @@ footer .container {
     }
 
     .about-image {
-        max-width: 200px; /* Reduce image size */
-        margin-bottom: 20px; /* Add spacing below the image */
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto 24px;
     }
 
     .about-text {
@@ -1043,14 +1044,33 @@ footer .container {
         justify-content: center;
     }
 
-    .hero-actions .button,
+    .hero-actions .button {
+        margin: 0;
+    }
+
+    .experience-header {
+        flex-wrap: nowrap;
+        gap: 10px;
+        padding: 16px 0 22px;
+    }
+
+    .experience-header h1 {
+        font-size: 1.35rem;
+        white-space: nowrap;
+        margin: 0;
+    }
+
     .experience-header .button {
         margin: 0;
+        padding: 8px 14px;
+        font-size: 0.85rem;
+        white-space: nowrap;
+        flex-shrink: 0;
     }
 
     .about-image img {
         margin-left: 0;
         width: 100%;
-        max-width: 300px;
+        max-width: 340px;
     }
 }

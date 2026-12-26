@@ -488,6 +488,17 @@ footer .container {
         padding: 4px 6px;
         display: inline-block;
     }
+
+    .experience-header {
+        padding: 16px 0 20px;
+        justify-content: center;
+    }
+
+    .experience-header h1 {
+        font-size: 1.55rem;
+        white-space: nowrap;
+        margin: 0;
+    }
 }
 
 nav ul li a.active {

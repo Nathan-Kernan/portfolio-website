@@ -5,9 +5,7 @@ const BLOG_TAGS = [
   'Everstead',
   'Warforged',
   'Agent OS',
-  'DiscForge',
-  'Career',
-  'Education'
+  'DiscForge'
 ];
 
 const BLOG_POSTS = [
@@ -73,32 +71,6 @@ const BLOG_POSTS = [
       'A Windows tray app and Python background pipeline for ripping, chunked encoding, subtitle OCR, and resource-aware publishing.',
     body: [
       'DiscForge automates optical disc archiving with FastAPI workers, FFmpeg chunked encoding, and a resource guard daemon that pauses heavy jobs automatically whenever I launch a game.'
-    ]
-  },
-  {
-    date: 'Aug 1, 2025',
-    title: 'How I Became a Software Engineer',
-    tags: ['Career'],
-    image: '../Content/Studying.jpeg',
-    imageAlt: 'Studying software engineering',
-    excerpt:
-      "I was given the opportunity to become a Software Engineer after 10 years of pursuing it. I didn't have a degree or any work experience in the field — but what I did slowly set myself up for success.",
-    body: [
-      "I was given the opportunity to become a Software Engineer after 10 years of pursuing it. I didn't have a degree or any work experience in the field.",
-      'By staying consistent with self-study, building practical projects, and taking every chance to learn inside the company, I earned my Software Engineer role at Fiserv.'
-    ]
-  },
-  {
-    date: 'Aug 1, 2025',
-    title: 'Getting a Degree When It Feels Impossible',
-    tags: ['Education'],
-    image: '../Content/Back_To_Basics.jpeg',
-    imageAlt: 'Back to basics studying',
-    excerpt:
-      'I had almost written off ever being someone to get a degree. Then I got a job that would pay for my education and a school that lets me study and test on my own time.',
-    body: [
-      'I had almost written off ever being someone to get a degree. It felt like something for people smarter or wealthier than me.',
-      'Finding employer tuition support alongside a flexible B.S. in Computer Science program turned it into a realistic step-by-step goal alongside full-time engineering work.'
     ]
   }
 ];
