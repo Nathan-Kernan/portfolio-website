@@ -507,16 +507,39 @@ footer .container {
         text-align: center;
     }
 
+    header {
+        margin: 14px auto;
+        border-radius: 22px;
+        padding: 0 8px;
+    }
+
+    .nav-container {
+        min-height: auto;
+        padding: 10px 8px;
+    }
+
     nav ul {
-        flex-direction: column;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
         align-items: center;
-        gap: 10px;
+        gap: 6px 14px;
         padding: 0;
         margin: 0;
     }
 
     nav ul li {
+        font-size: 1rem;
         margin-left: 0;
-        margin-bottom: 10px;
+        margin-bottom: 0;
     }
+
+    nav ul li a {
+        padding: 4px 6px;
+        display: inline-block;
+    }
+}
+
+nav ul li a.active {
+    color: rgb(0, 85, 255);
 }
