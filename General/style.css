@@ -325,6 +325,10 @@ nav ul li a:hover {
     margin-left: 0;
 }
 
+.education-work-table .catalog-row {
+    margin-top: 8px;
+}
+
 /* Contact Section */
 .contact-box {
     background: url('../Content/Contact/LincolnNECapital.jpeg') no-repeat center center/cover;
