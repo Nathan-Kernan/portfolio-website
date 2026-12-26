@@ -38,26 +38,106 @@
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
-            <h1>My <span class="blue-text">Projects</span></h1><br>
+            <h1>Games &amp; <span class="blue-text">Software</span></h1><br>
             <div class="projects-grid">
-                <a href="https://github.com/Nathan-Kernan/InventoryTracker_Csharp" class="project-item">
+                <div id="rampart" class="project-item">
+                    <div class="project-banner banner-rampart">
+                        <span class="project-badge">Game #1 · Free</span>
+                        <i class="fa-solid fa-chess-rook"></i>
+                        <small>Web · Google Play · Steam</small>
+                    </div>
+                    <h3>Rampart</h3>
+                    <p>A fast defend-your-castle game built on Undercroft, designed to run in-browser on this site as well as Google Play and Steam.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=Rampart" class="view-project">Rampart Devlog &rarr;</a>
+                    </div>
+                </div>
+
+                <div id="everstead" class="project-item">
+                    <div class="project-banner banner-everstead">
+                        <span class="project-badge">Game #2 · Dream Project</span>
+                        <i class="fa-solid fa-tree"></i>
+                        <small>3rd-Person Fantasy Life-Sim RPG</small>
+                    </div>
+                    <h3>Everstead</h3>
+                    <p>A solo-MMO feeling third-person fantasy life-sim RPG planned for Steam, focusing on exploration, homesteading, and progression.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=Everstead" class="view-project">Everstead Devlog &rarr;</a>
+                    </div>
+                </div>
+
+                <div id="warforged" class="project-item">
+                    <div class="project-banner banner-warforged">
+                        <span class="project-badge">Game #3 · Planned</span>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <small>Fixed-Camera Narrative ARPG</small>
+                    </div>
+                    <h3>Warforged</h3>
+                    <p>A story-driven Diablo-style action RPG with fixed heroes and a complete narrative arc, planned for Steam.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=Warforged" class="view-project">Warforged Devlog &rarr;</a>
+                    </div>
+                </div>
+
+                <div id="undercroft" class="project-item">
+                    <div class="project-banner banner-undercroft">
+                        <span class="project-badge">C++20 · Flecs · Sokol · Jolt</span>
+                        <i class="fa-solid fa-gears"></i>
+                        <small>Custom Engine + Visual Editor</small>
+                    </div>
+                    <h3>Undercroft Engine</h3>
+                    <p>My personal C++20 game engine and ImGui editor built for hard 60 FPS performance, deterministic 60 Hz simulation, and Lua scripting.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=Undercroft" class="view-project">Engine Devlog &rarr;</a>
+                    </div>
+                </div>
+
+                <div id="agent-os" class="project-item">
+                    <div class="project-banner banner-agentos">
+                        <span class="project-badge">Python · FastAPI · SQLite</span>
+                        <i class="fa-solid fa-robot"></i>
+                        <small>AI Orchestration &amp; Homelab</small>
+                    </div>
+                    <h3>Colossus / Agent OS</h3>
+                    <p>Self-hosted multi-agent platform running on Proxmox that automates issue tracking, PR review gates, and weekly devlog drafts.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=Agent+OS" class="view-project">Agent OS Devlog &rarr;</a>
+                    </div>
+                </div>
+
+                <div id="discforge" class="project-item">
+                    <div class="project-banner banner-discforge">
+                        <span class="project-badge">Python · FFmpeg · Windows</span>
+                        <i class="fa-solid fa-compact-disc"></i>
+                        <small>Automated Optical Media Pipeline</small>
+                    </div>
+                    <h3>DiscForge</h3>
+                    <p>Windows tray app and background worker pipeline that rips, encodes, OCRs subtitles, and publishes optical discs automatically.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=DiscForge" class="view-project">DiscForge Devlog &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="earlier-heading">Earlier <span class="blue-text">Projects</span></h2>
+            <div class="projects-grid">
+                <a href="Games/clickerGame.html" class="project-item">
+                    <img src="../Content/Projects/Clicker Game.jpg" alt="Clicker Game">
+                    <h3>Clicker Game</h3>
+                    <p>An interactive browser game built with HTML, CSS, and JavaScript to practice front-end UI and game loop fundamentals.</p>
+                    <span class="view-project">Play Game</span>
+                </a>
+                <a href="https://github.com/Nathan-Kernan/InventoryTracker_Csharp" class="project-item" target="_blank" rel="noopener noreferrer">
                     <img src="../Content/Projects/InventoryTrackerCsharp.jpg" alt="Inventory Tracker">
                     <h3>Inventory Tracker</h3>
                     <p>A simple inventory management system built in C# using .NET 8. 
                         This console application allows users to add, view, and remove items from an inventory.</p>
                     <span class="view-project">View Project</span>
                 </a>
-                <a href="https://github.com/Nathan-Kernan/COBOL_Projects" class="project-item">
-                    <img src="../Content/Projects/Meeting_With_Spreadsheets.jpeg" alt="Project 2">
+                <a href="https://github.com/Nathan-Kernan/COBOL_Projects" class="project-item" target="_blank" rel="noopener noreferrer">
+                    <img src="../Content/Projects/Meeting_With_Spreadsheets.jpeg" alt="COBOL Programs">
                     <h3>COBOL Programs</h3>
                     <p>Repository for some small COBOL programs I've worked on.</p>
-                    <span class="view-project">View Project</span>
-                </a>
-                <a href="Games/clickerGame.html" class="project-item">
-                    <img src="../Content/Projects/Clicker Game.jpg" alt="Project 3">
-                    <h3>Clicker Game</h3>
-                    <p>I’m currently developing an interactive browser game using web technologies, 
-                        focused on improving my JavaScript and UI design skills.</p>
                     <span class="view-project">View Project</span>
                 </a>
             </div>
@@ -66,9 +146,9 @@
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 Nathan Kernan. All rights reserved.</p>
+            <p>&copy; 2026 Nathan Kernan. All rights reserved.</p>
             <div class="social-links">
-                <a href="www.linkedin.com/in/nathankernan-dev" target="_blank" rel="noopener noreferrer" title="Visit my LinkedIn profile">
+                <a href="https://www.linkedin.com/in/nathankernan-dev" target="_blank" rel="noopener noreferrer" title="Visit my LinkedIn profile">
                     <i class="fab fa-linkedin"></i>
                 </a>
                 <a href="https://github.com/Nathan-Kernan" target="_blank" rel="noopener noreferrer" title="Visit my GitHub profile">
@@ -83,8 +163,6 @@
             </div>
         </div>
     </footer>
-
-    <script src="script.js"></script> 
 
 </body>
 </html>

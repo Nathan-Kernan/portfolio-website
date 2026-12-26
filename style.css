@@ -534,6 +534,108 @@ nav ul li a:hover {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.hero-actions .button {
+    margin-left: 0;
+}
+
+.button-outline {
+    padding: 7px 24px;
+    background-color: #fff;
+    color: #007bff;
+    border: 2px solid #007bff;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.button-outline:hover {
+    background-color: #007bff;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.project-banner {
+    height: 210px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    padding: 18px;
+    position: relative;
+    border-bottom: 1px solid #ddd;
+}
+
+.project-banner i {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.project-banner small {
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.project-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+.banner-rampart { background: linear-gradient(135deg, #1d4ed8, #0f172a); }
+.banner-undercroft { background: linear-gradient(135deg, #0369a1, #1e293b); }
+.banner-agentos { background: linear-gradient(135deg, #2563eb, #1e1b4b); }
+
+.project-item h3 {
+    margin: 15px auto 5px;
+    display: inline-block;
+    padding: 5px 12px;
+}
+
+.project-card-actions {
+    margin-top: auto;
+    display: flex;
+    border-top: 1px solid #ddd;
+}
+
+.project-card-actions .view-project {
+    flex: 1;
+    border-radius: 0;
+    padding: 14px 10px;
+}
+
+.project-card-actions .view-project:hover {
+    background-color: #0056b3;
+}
+
+.project-card-actions .view-project-secondary {
+    background-color: #f1f5f9;
+    color: #0056b3;
+    border-left: 1px solid #ddd;
+}
+
+.project-card-actions .view-project-secondary:hover {
+    background-color: #e2e8f0;
+    color: #003d80;
+}
+
 /* Blog Section */
 .blog {
     padding: 80px 0;

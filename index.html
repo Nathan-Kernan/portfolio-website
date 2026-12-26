@@ -34,11 +34,14 @@
                 <h1>Software Engineer</h1>
                 <br>
                 <p> I am currently working in the <strong>financial services</strong> industry at Fiserv as a <strong>Software Engineer</strong>.
-                    I play a critical role in designing, developing, and maintaining high-quality software applications.
-                    I work with cross-functional teams to deliver solutions that align with my business's goals and client needs.
+                    Outside of work, I build my own <strong>C++20 game engine (Undercroft)</strong>, indie games, and local <strong>AI automation tools</strong>.
                 </p>
                 <br>
-                <a href="mailto:nathankernan@outlook.com" class="button">Let's Talk</a>
+                <div class="hero-actions">
+                    <a href="mailto:nathankernan@outlook.com" class="button">Let's Talk</a>
+                    <a href="Projects/projects.html" class="button-outline">Projects</a>
+                    <a href="Blog/blog.html" class="button-outline">Dev Blog</a>
+                </div>
                 <br>
                 <br>
             </div>
@@ -56,17 +59,17 @@
                 <a href="Experience/experience.html" class="button">See More &nbsp;<i class="fa-solid fa-circle-right"></i></a>
             </div>
             <div class="experience-grid">
-                <a href="index.html" class="experience-item">
+                <a href="Projects/projects.html" class="experience-item">
                     <div class="experience-icon">
-                        <i class="fa-brands fa-html5"></i>
+                        <i class="fa-solid fa-gamepad"></i>
                     </div>
-                        <h3>Web Development</h3>
+                        <h3>C++20 &amp; Game Development</h3>
                     <p>
-                        Deliver websites that are both highly functional and 
-                        aesthetically engaging, resulting in positive and user-friendly online experiences.
+                        Building Undercroft — a custom C++20 game engine and ImGui editor —
+                        to ship Rampart, Everstead, and Warforged.
                     </p>
                 </a>
-                <a href="https://github.com/Nathan-Kernan/COBOL_Projects" class="experience-item">
+                <a href="Experience/experience.html" class="experience-item">
                     <div class="experience-icon">
                         <i class="fa-solid fa-square-binary"></i>
                     </div>
@@ -76,14 +79,14 @@
                         database manipulation and code maintenance on mainframe platforms.
                     </p>
                 </a>
-                <a href="General/placeholder.html"d class="experience-item">
+                <a href="Blog/blog.html?tag=Agent+OS" class="experience-item">
                     <div class="experience-icon">
                         <i class="fa-solid fa-code"></i>
                     </div>
                         <h3>Automation and AI</h3>
                     <p>
-                        General experience in Python programming, capable 
-                        of developing and implementing solutions across different domains.
+                        Python and FastAPI orchestration systems including Agent OS, DiscForge,
+                        and this site's weekly AI-assisted devlog workflow.
                     </p>
                 </a>
             </div>
@@ -125,28 +128,57 @@
 
     <section id="projects" class="home-projects">
         <div class="container">
-            <h1>My <span class="blue-text">Projects</span></h1><br>
+            <div class="experience-header">
+                <h1>My <span class="blue-text">Projects</span></h1>
+                <a href="Projects/projects.html" class="button">All Projects &nbsp;<i class="fa-solid fa-circle-right"></i></a>
+            </div>
             <div class="projects-grid">
-                <a href="https://github.com/Nathan-Kernan/InventoryTracker_Csharp" class="project-item">
-                    <img src="Content/Projects/InventoryTrackerCsharp.jpg" alt="Inventory Tracker">
-                    <h3>Inventory Tracker</h3>
-                    <p>A simple inventory management system built in C# using .NET 8. 
-                        This console application allows users to add, view, and remove items from an inventory.</p>
-                    <span class="view-project">View Project</span>
-                </a>
-                <a href="https://github.com/Nathan-Kernan/COBOL_Projects" class="project-item">
-                    <img src="Content/Projects/Meeting_With_Spreadsheets.jpeg" alt="COBOL Programs">
-                    <h3>COBOL Programs</h3>
-                    <p>Repository for some small COBOL programs I've worked on.</p>
-                    <span class="view-project">View Project</span>
-                </a>
+                <div class="project-item">
+                    <div class="project-banner banner-rampart">
+                        <span class="project-badge">Free Game · Web &amp; Steam</span>
+                        <i class="fa-solid fa-chess-rook"></i>
+                        <small>Castle Defense · Built on Undercroft</small>
+                    </div>
+                    <h3>Rampart</h3>
+                    <p>A fast defend-your-castle game built in my custom C++20 engine, planned to be playable right here on my website, Google Play, and Steam.</p>
+                    <div class="project-card-actions">
+                        <a href="Projects/projects.html#rampart" class="view-project">Details</a>
+                        <a href="Blog/blog.html?tag=Rampart" class="view-project view-project-secondary">Devlog &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-banner banner-undercroft">
+                        <span class="project-badge">Custom C++20 Engine</span>
+                        <i class="fa-solid fa-gears"></i>
+                        <small>60 FPS Forward Renderer · ImGui Editor</small>
+                    </div>
+                    <h3>Undercroft Engine</h3>
+                    <p>My personal C++20 game engine and visual editor designed for hard 60 FPS performance, deterministic gameplay, and fantasy RPGs.</p>
+                    <div class="project-card-actions">
+                        <a href="Projects/projects.html#undercroft" class="view-project">Details</a>
+                        <a href="Blog/blog.html?tag=Undercroft" class="view-project view-project-secondary">Devlog &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-banner banner-agentos">
+                        <span class="project-badge">Python · FastAPI · AI</span>
+                        <i class="fa-solid fa-robot"></i>
+                        <small>Multi-Agent Homelab Control Plane</small>
+                    </div>
+                    <h3>Colossus / Agent OS</h3>
+                    <p>Self-hosted AI orchestration platform running on Proxmox that coordinates local models, project plans, and weekly devlog drafts.</p>
+                    <div class="project-card-actions">
+                        <a href="Projects/projects.html#agent-os" class="view-project">Details</a>
+                        <a href="Blog/blog.html?tag=Agent+OS" class="view-project view-project-secondary">Devlog &rarr;</a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 Nathan Kernan. All rights reserved.</p>
+            <p>&copy; 2026 Nathan Kernan. All rights reserved.</p>
             <div class="social-links">
                 <a href="https://www.linkedin.com/in/nathankernan-dev" target="_blank" rel="noopener noreferrer" title="Visit my LinkedIn profile">
                     <i class="fab fa-linkedin"></i>
@@ -164,6 +196,5 @@
         </div>
     </footer>
 
-    <script src="script.js"></script> 
 </body>
 </html>

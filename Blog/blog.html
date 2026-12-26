@@ -39,50 +39,43 @@
     <section id="blog" class="blog">
         <div class="container">
             <div class="blog-header">
-                <h1>My <span class="blue-text">Blog</span></h1>
+                <h1>My <span class="blue-text">Dev Blog</span></h1>
             </div>
-            <div class="blog-grid">
-                <div class="blog-post">
-                    <div class="date-badge">Aug 1, 2025</div>
-                    <img src="../Content/Studying.jpeg" alt="Blog Post 1">
-                    <div class="blog-icon">
-                        <i class="fa-solid fa-hashtag"></i>
-                        <p>Career Change</p>
-                    </div>
-                    <h3>How I Became a Software Engineer</h3>
-                    <p>
-                        I was given the opportunity to become a Software Engineer after 10 years of pursuing it.
-                        I didn't have a degree or any work experience in the field.
-                        But what I did, slowly set myself up for success.
-                    </p>
-                    <a href="../General/placeholder.html" class="button">Read More</a>
-                </div>
-                <div class="blog-post">
-                    <div class="date-badge">Aug 1, 2025</div>
-                    <img src="../Content/Back_To_Basics.jpeg" alt="Blog Post 2">
-                    <div class="blog-icon">
-                        <i class="fa-solid fa-hashtag"></i>
-                        <p>Education</p>
-                    </div>
-                    <h3>Getting a Degree When It Feels Impossible</h3>
-                    <p>
-                        I had almost written off ever being someone to get a degree.
-                        It felt like something for people smarter or wealthier than me.
-                        Then I got a job that would pay for my education,
-                        and a school that would let me study and test on my own time. 
-                    </p>
-                    <a href="../General/placeholder.html" class="button">Read More</a>
-                </div>
-                </div>
+
+            <div class="tag-filter-bar" id="tag-filter-bar" role="tablist" aria-label="Filter posts by topic"></div>
+
+            <details class="ai-devlog-note">
+                <summary>How this blog stays updated every week (AI-drafted, human-reviewed)</summary>
+                <p>
+                    Each week, an automated workflow summarizes my merged pull requests into a draft devlog post without
+                    exposing private repository code, then opens a Pull Request on this site for my review before publishing.
+                </p>
+            </details>
+
+            <div class="blog-grid" id="blog-grid"></div>
         </div>
     </section>
+
+    <!-- Article Reader Modal -->
+    <div class="blog-modal-backdrop" id="blog-modal" aria-hidden="true">
+        <div class="blog-modal" role="dialog" aria-modal="true" aria-labelledby="blog-modal-title">
+            <div class="blog-modal-header">
+                <div>
+                    <div class="blog-modal-meta" id="blog-modal-meta"></div>
+                    <h2 id="blog-modal-title"></h2>
+                </div>
+                <button type="button" class="blog-modal-close" id="blog-modal-close" aria-label="Close article">&times;</button>
+            </div>
+            <div class="blog-modal-body" id="blog-modal-body"></div>
+        </div>
+    </div>
 
     <!-- Footer Section -->
     <footer>
         <div class="container">
-            <p>&copy; 2025 Nathan Kernan. All rights reserved.</p>
+            <p>&copy; 2026 Nathan Kernan. All rights reserved.</p>
             <div class="social-links">
-                <a href="www.linkedin.com/in/nathankernan-dev" target="_blank" rel="noopener noreferrer" title="Visit my LinkedIn profile">
+                <a href="https://www.linkedin.com/in/nathankernan-dev" target="_blank" rel="noopener noreferrer" title="Visit my LinkedIn profile">
                     <i class="fab fa-linkedin"></i>
                 </a>
                 <a href="https://github.com/Nathan-Kernan" target="_blank" rel="noopener noreferrer" title="Visit my GitHub profile">
@@ -98,7 +91,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script> 
+    <script src="blog.js"></script>
 
 </body>
 </html>
