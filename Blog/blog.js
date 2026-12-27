@@ -74,6 +74,20 @@ const BLOG_POSTS = [
       "Inside the editor, I am also designing Undercroft Studio workflows that keep every asset cleanly documented and Steam-ready.",
     ],
   },
+  {
+    title: "Warforged and the case for fixed heroes",
+    tags: ["Warforged"],
+    art: "warforged",
+    slug: "warforged",
+    caption: "A sword beneath an eclipse in the mountains",
+    excerpt:
+      "Warforged is a planned action RPG for Steam. The idea is to put you in the shoes of heroes whose stories are already in motion.",
+    headings: ["Who are you playing?", "Where it fits on the roadmap"],
+    body: [
+      "The plan for Warforged is to give you a fixed cast of playable heroes. With a known protagonist, I can write encounters around that hero’s history. Imagine how a fight might change if the hero knows the person on the other side.",
+      "The plan is a fixed-camera action RPG built on Undercroft. Rampart comes first, followed by Everstead. That gives me time to develop the engine before taking on the full story of Warforged.",
+    ],
+  },
 ];
 
 const main = document.querySelector("main");
@@ -100,7 +114,7 @@ const tags = (p) =>
 const info = (p, by = false) =>
   "<div class=info>" +
   (by ? "Nathan Kernan · " : "") +
-  p.date +
+  (p.date ?? "Project overview") +
   " <span>·</span> 1 min read</div>";
 const button = (i) =>
   '<a class=cta href="' +
@@ -128,10 +142,10 @@ function render() {
       list.every((j) => BLOG_POSTS[j].tags[0] !== currentTag);
     p = BLOG_POSTS[i];
     main.innerHTML = `<div class=row><h1>My <em>Dev Blog</em></h1><div class=filters role=group aria-label="Filter by project">${BLOG_TAGS.map((t) => '<a href="' + filterUrl(t) + '"' + (t === currentTag ? ' aria-current="true"' : "") + ">" + t + "</a>").join("")}</div></div>
- <section class="feature ${p.art === "rampart" ? "" : "other"}">${pic(i)}<div class=copy><div class=label>${primary > 0 ? "Featured post" : "Latest post"} &nbsp; / &nbsp; ${currentTag === "All" ? p.tags[0] : currentTag}</div><h2><a href="${link(i)}">${p.title}</a></h2>${info(p)}<p>${p.excerpt}</p>${button(i)}</div></section>
+ <section class="feature ${p.art === "rampart" ? "" : "other"}">${pic(i)}<div class=copy><div class=label>${!p.date ? "Featured project" : primary > 0 ? "Featured post" : "Latest post"} &nbsp; / &nbsp; ${currentTag === "All" ? p.tags[0] : currentTag}</div><h2><a href="${link(i)}">${p.title}</a></h2>${info(p)}<p>${p.excerpt}</p>${button(i)}</div></section>
  ${
    list.length
-     ? `<h2 class=line>${related ? "Related posts" : "Earlier posts"}</h2><div class="grid ${list.length === 1 ? "single" : ""}">` +
+     ? `<h2 class=line>${related ? "Related posts" : "Earlier posts"}</h2><div class="grid ${list.length === 1 ? "single" : list.length === 4 ? "four" : ""}">` +
        list
          .map((j) => {
            let q = BLOG_POSTS[j];

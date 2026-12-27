@@ -25,11 +25,11 @@
   --nav: #050506;
   --navaccent: #fff;
   --accent: var(--ink);
-  --fill: #a50009;
+  --fill: #bc000a;
   --mark: var(--fill);
   /* Saturated red with 3:1 contrast for large type on charcoal. */
-  --heading: #cd0009;
-  --base: #670006;
+  --heading: #e0000a;
+  --base: #760007;
   --card: #171719;
   --shade: 9, 7, 11;
 }
@@ -165,13 +165,6 @@ footer .social-links a {
 .project-badge {
   background: #000b;
 }
-.banner-warforged {
-  background: linear-gradient(135deg, #7f1d1d, #19161c);
-  justify-content: center;
-}
-.banner-warforged i {
-  display: block;
-}
 #game {
   text-align: center;
   padding: 60px 10px;
@@ -240,6 +233,12 @@ footer .social-links a {
 }
 :root[data-theme="dark"] .banner-agentos {
   --art: url("Content/Art/agentos-dark.png");
+}
+.banner-warforged {
+  --art: url("Content/Art/warforged.png");
+}
+:root[data-theme="dark"] .banner-warforged {
+  --art: url("Content/Art/warforged-dark.png");
 }
 .banner-everstead {
   --art: url("Content/Art/everstead.png");

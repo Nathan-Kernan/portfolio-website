@@ -430,3 +430,17 @@ h3 {
     aspect-ratio: auto;
   }
 }
+@media (min-width: 851px) {
+  .grid.four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1180px) {
+  .grid.four {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+  .four .post section {
+    padding: 18px;
+  }
+}
