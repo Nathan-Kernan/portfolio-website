@@ -16,8 +16,8 @@ html, body {
 body {
     font-family: sans-serif; /* Choose a suitable font */
     line-height: 1.6;
-    background-color: #fdfdfd; /* Light background */
-    color: #333; /* Dark text */
+    background-color: var(--paper); /* Light background */
+    color: var(--ink); /* Dark text */
 }
 
 .container {
@@ -26,15 +26,15 @@ body {
 }
 
 hr {
-    border: 3px solid rgb(70, 70, 70); /* Light gray line */
-    height: 50px;
-    background-color: #007bff; /* Light gray line */
+    border: none;
+    height: 5px;
+    background: var(--fill);
 }
 
 .button {
     margin-left: auto; /* Push the button to the far right */
     padding: 7px 28px; /* Adjust padding for button size */
-    background-color: #007bff;
+    background-color: var(--fill);
     color: #fff;
     text-decoration: none;
     border-radius: 20px; /* Rounded button */
@@ -47,7 +47,7 @@ hr {
 }
 
 .button:hover {
-    background-color: #0056b3;
+    background-color: var(--base);
     transform: scale(1.1); /* Slightly increase the size */
     transition: transform 0.4s ease, color 0.4s ease; /* Smooth scaling and color transition */
 }
@@ -57,15 +57,15 @@ hr {
     padding: 10px 20px;
     font-size: 1rem;
     font-weight: bold;
-    color: #007bff;
-    background-color: white;
+    color: var(--accent);
+    background-color: var(--card);
     text-decoration: none;
     border-radius: 25px;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .white-button:hover {
-    background-color: #ededed;
+    background-color: var(--soft);
     transform: scale(1.1); /* Slightly increase the size */
     transition: transform 0.4s ease, color 0.4s ease; /* Smooth scaling and color transition */
 }
@@ -81,7 +81,7 @@ hr {
 }
 
 .blue-text {
-    color: rgb(0, 85, 255);
+    color: var(--accent);
     font-weight: bold;
 }
 
@@ -90,7 +90,7 @@ hr {
 }
 
 h1, h2, h3 {
-    margin: -5px;
+    margin: 0;
 }
 
 h1 {
@@ -115,7 +115,7 @@ h3 {
     max-width: 1200px;
     margin: 0 auto;
     gap: 20px;
-    padding: 0 20px;
+    padding: 36px 20px;
     box-sizing: border-box;
 }
 
@@ -141,23 +141,23 @@ h3 {
 
 .home-experience {
     padding: 60px 0;
-    background-color: #fff; /* Set the background color for the experience section */
+    background-color: var(--paper); /* Set the background color for the experience section */
 }
 
 .home-about {
     padding: 60px 0;
-    background-color: #007bff;
+    background-color: var(--fill);
     color: white;
 }
 
 .home-projects {
     padding: 60px 0;
-    background-color: #fff;
+    background-color: var(--paper);
 }
 
 .home-blog {
     padding: 60px 0;
-    background-color: #007bff;
+    background-color: var(--fill);
 }
 
 .home-blog h1 {
@@ -168,7 +168,7 @@ h3 {
 
 /* Header */
 .header-wrapper {
-    background-color: #007bff; /* Blue background behind the header */
+    background-color: var(--fill); /* Blue background behind the header */
     padding-top: 5px; /* Add padding to create space around the header */
     padding-bottom: 60px;
 }
@@ -182,86 +182,10 @@ h3 {
     font-weight: normal; /* Removes bold styling */
 }
 
-header {
-    background-color: #fff; /* White background */
-    border-radius: 30px; /* Rounded header */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional shadow */
-    max-width: 90%; /* Ensure it doesn't stretch too wide */
-    margin: 25px auto; /* Center the header horizontally */
-    overflow: hidden; /* Prevent content from overflowing */
-    padding: 0px 10px;
-}
-
-nav {
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.nav-container {
-    position: relative;
-    display: flex; /* Use Flexbox for alignment */
-    justify-content: center; /* Center the navigation items horizontally */
-    align-items: center; /* Center the navigation items vertically */
-    padding: 10px 20px; /* Add padding for spacing */
-    background-color: #fff; /* Optional: Ensure a consistent background */
-    min-height: 80px; /* Set a minimum height, but allow it to grow */
-    flex-wrap: wrap; /* Allow items to wrap on smaller screens */
-}
-
-nav ul {
-    display: flex; /* Use Flexbox for alignment */
-    list-style: none; /* Remove default list styling */
-    align-items: center; /* Vertically align nav items */
-    flex-wrap: wrap; /* Allow nav items to wrap on smaller screens */
-    gap: 10px; /* Add spacing between nav items */
-    margin-left: 0; /* Center the nav items */ 
-    padding: 0; /* Remove default padding */
-}
-
-nav ul li {
-    font-weight: bold;
-    font-size: 1.5rem;
-    margin-left: 20px; /* Add spacing between nav items */
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: #555;
-    transition: color 0.3s ease;
-}
-
-.nav-button {
-    position: absolute;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    padding: 7px 28px;
-    background-color: #007bff;
-    color: #fff;
-    text-decoration: none;
-    border-radius: 20px;
-    transition: background-color 0.3s ease;
-    display: inline-block;
-    font-size: 1rem;
-    font-weight: bold;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-nav ul li a:hover,
-nav ul li a.active {
-    color: rgb(0, 85, 255);
-}
-
-nav ul li a:hover {
-    transform: scale(1.3); /* Slightly increase the size */
-    transition: transform 0.6s ease, color 0.4s ease; /* Smooth scaling and color transition */
-    display: inline-block; /* Ensure the element respects the transform property */
-}
-
 /* Hero Section */
 .hero {
     padding: 80px 0;
-    background-color: #007bff; /* Light gray background */
+    background-color: var(--fill); /* Light gray background */
 }
 
 .hero-content {
@@ -272,23 +196,23 @@ nav ul li a:hover {
 .hero-content h1 {
     font-size: 2.5rem;
     margin-bottom: 15px;
-    color: #222;
+    color: var(--ink);
 }
 
 .hero-content p {
     font-size: 1.1rem;
-    color: #666;
+    color: var(--sub);
     margin-bottom: 25px;
 }
 
 /* experience Section */
 .experience {
     padding: 60px 0;
-    background-color: #f9f9f9;
+    background-color: var(--soft);
 }
 
 .experience-header {
-    color: black;
+    color: var(--ink);
     padding: 20px 0 30px;
     position: relative;
     display: flex; /* Enable Flexbox */
@@ -304,26 +228,26 @@ nav ul li a:hover {
 
 .experience-icon i {
     font-size: 2.5rem; /* Adjust icon size */
-    color: #007bff;
+    color: var(--accent);
 }
 
 .experience h2 {
     font-size: 2rem;
     text-align: center;
     margin-bottom: 30px;
-    color: #222;
+    color: var(--ink);
 }
 
 .experience-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 30px;
 }
 
 .experience-item {
     display: block; /* Make the entire container clickable */
-    background-color: #fff; /* Set a white background for the entire box */
-    border: 1px solid #ddd; /* Add a single border around the entire box */
+    background-color: var(--card); /* Set a white background for the entire box */
+    border: 1px solid var(--line); /* Add a single border around the entire box */
     border-radius: 8px; /* Add rounded corners to the box */
     overflow: hidden; /* Ensure content stays within the rounded corners */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
@@ -342,7 +266,7 @@ nav ul li a:hover {
 .experience-item h3 {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #222;
+    color: var(--ink);
     margin-top: 10px; /* Reduce the top margin */
     margin-bottom: 0; /* Keep consistent spacing below */
     text-decoration: none; /* Remove default underline */
@@ -351,7 +275,7 @@ nav ul li a:hover {
 
 .experience-item p {
     font-size: 1rem;
-    color: #666;
+    color: var(--sub);
     line-height: 1.6;
 }
 
@@ -374,11 +298,12 @@ nav ul li a:hover {
 }
 
 .about-image img {
-    width: 150%;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
     height: auto;
     border-radius: 50%; /* Make the image circular */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add shadow for depth */
-    margin-left: -150px; /* Adjust the image position */
 }
 
 .about-text {
@@ -423,17 +348,17 @@ nav ul li a:hover {
 /* Education & Work Section */
 .education-work {
     padding: 60px 0;
-    background-color: #f9f9f9;
+    background-color: var(--soft);
 }
 
 .journey-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 40px;
 }
 
 .education-work-table {
-    background: #fff;
+    background: var(--card);
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
@@ -452,7 +377,7 @@ nav ul li a:hover {
 
 .education-work-table h3 {
     font-size: 1.5rem;
-    color: #222;
+    color: var(--ink);
     margin-bottom: 15px;
     margin-top: 0;
 }
@@ -463,30 +388,30 @@ nav ul li a:hover {
 }
 
 .education-work-table ul li {
-    background-color: #fff; /* White background for the table */
-    border: 1px solid #ddd; /* Light gray border */
+    background-color: var(--card); /* White background for the table */
+    border: 1px solid var(--line); /* Light gray border */
     border-radius: 8px; /* Rounded corners */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
     padding: 15px; /* Add padding inside the box */
     margin-bottom: 15px; /* Add spacing between items */
     font-size: 1rem;
-    color: black;
+    color: var(--ink);
     margin-bottom: 10px;
 }
 .education-work-table i {
-    color: #007bff;
+    color: var(--accent);
     margin-left: 10px;
 }
 
 /* Projects Section */
 .projects {
     padding: 80px 0;
-    background-color: #fff;
+    background-color: var(--card);
 }
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
     gap: 30px;
 }
 
@@ -495,8 +420,8 @@ nav ul li a:hover {
     flex-direction: column; /* Stack content vertically */
     justify-content: flex-start; /* Align content at the top */
     height: 100%; /* Ensure consistent height for all project items */
-    background-color: #fff; /* Set a white background for the entire box */
-    border: 1px solid #ddd; /* Add a single border around the entire box */
+    background-color: var(--card); /* Set a white background for the entire box */
+    border: 1px solid var(--line); /* Add a single border around the entire box */
     border-radius: 8px; /* Add rounded corners to the box */
     overflow: hidden; /* Ensure content stays within the rounded corners */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
@@ -515,23 +440,23 @@ nav ul li a:hover {
     width: 100%; /* Make the image fill the width of the box */
     height: 350px; /* Set a consistent height for all images */
     object-fit: cover; /* Ensure the image fills the container without distortion */
-    border-bottom: 1px solid #ddd; /* Add a dividing line between the image and the content */
+    border-bottom: 1px solid var(--line); /* Add a dividing line between the image and the content */
 }
 
 .project-item h3 {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #222;
+    color: var(--ink);
     margin: 5px 140px;
     text-decoration: none; /* Remove default underline */
-    border-bottom: 2px solid #575757;
+    border-bottom: 2px solid var(--line);
     padding-top: 10px;
     padding-bottom: 5px; /* Add spacing between the text and the underline */
 }
 
 .project-item p {
     margin: 15px; /* Add spacing inside the box */
-    color: #333; /* Text color */
+    color: var(--ink); /* Text color */
 }
 
 .project-item .view-project {
@@ -541,7 +466,7 @@ nav ul li a:hover {
     font-size: 1rem;
     font-weight: bold;
     color: #fff; /* White text */
-    background-color: #007bff; /* Blue background */
+    background-color: var(--fill); /* Blue background */
     text-decoration: none;
     border-radius: 0 0 8px 8px; /* Rounded corners only at the bottom */
     transition: background-color 0.3s ease, color 0.3s ease;
@@ -560,9 +485,9 @@ nav ul li a:hover {
 
 .button-outline {
     padding: 7px 24px;
-    background-color: #fff;
-    color: #007bff;
-    border: 2px solid #007bff;
+    background-color: var(--card);
+    color: var(--accent);
+    border: 2px solid var(--accent);
     text-decoration: none;
     border-radius: 20px;
     transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
@@ -572,7 +497,7 @@ nav ul li a:hover {
 }
 
 .button-outline:hover {
-    background-color: #007bff;
+    background-color: var(--fill);
     color: #fff;
     transform: scale(1.05);
 }
@@ -586,7 +511,7 @@ nav ul li a:hover {
     color: #fff;
     padding: 18px;
     position: relative;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid var(--line);
 }
 
 .project-banner i {
@@ -612,9 +537,6 @@ nav ul li a:hover {
     border-radius: 999px;
 }
 
-.banner-rampart { background: linear-gradient(135deg, #1d4ed8, #0f172a); }
-.banner-undercroft { background: linear-gradient(135deg, #0369a1, #1e293b); }
-.banner-agentos { background: linear-gradient(135deg, #2563eb, #1e1b4b); }
 
 .project-item h3 {
     margin: 15px auto 5px;
@@ -625,7 +547,7 @@ nav ul li a:hover {
 .project-card-actions {
     margin-top: auto;
     display: flex;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid var(--line);
 }
 
 .project-card-actions .view-project {
@@ -635,29 +557,29 @@ nav ul li a:hover {
 }
 
 .project-card-actions .view-project:hover {
-    background-color: #0056b3;
+    background-color: var(--base);
 }
 
 .project-card-actions .view-project-secondary {
-    background-color: #f1f5f9;
-    color: #0056b3;
-    border-left: 1px solid #ddd;
+    background-color: var(--soft);
+    color: var(--accent);
+    border-left: 1px solid var(--line);
 }
 
 .project-card-actions .view-project-secondary:hover {
-    background-color: #e2e8f0;
-    color: #003d80;
+    background-color: var(--soft);
+    color: var(--accent);
 }
 
 /* Blog Section */
 .blog {
     padding: 80px 0;
-    background-color: #f9f9f9;
+    background-color: var(--soft);
 }
 
 .blog-icon {
     font-size: .8rem; /* Adjust icon size */
-    color: grey; /* Set icon color */
+    color: var(--sub); /* Set icon color */
     text-align: left; /* Center the icon */
     display: flex;
     margin-top: 15px;
@@ -668,7 +590,7 @@ nav ul li a:hover {
 .blog-icon p {
     margin-top: -4px;
     margin-left: -13px; 
-    color: grey; /* Text color */
+    color: var(--sub); /* Text color */
     font-size: .95rem; /* Adjust text size */
     font-weight: bold;
     opacity: 0.85; /* Slightly faded text */
@@ -677,17 +599,17 @@ nav ul li a:hover {
 .blog h1 {
     text-align: center;
     margin-bottom: 50px;
-    color: #222;
+    color: var(--ink);
 }
 
 .blog-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
     gap: 30px;
 }
 
 .blog-post {
-    background-color: #fff;
+    background-color: var(--card);
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
@@ -698,7 +620,7 @@ nav ul li a:hover {
     position: absolute;
     top: 15px; /* Position the badge at the top */
     left: 15px; /* Position the badge on the left */
-    background-color: #007bff; /* Blue background */
+    background-color: var(--fill); /* Blue background */
     color: #fff; /* White text */
     font-size: 0.9rem; /* Adjust font size */
     font-weight: bold;
@@ -717,7 +639,7 @@ nav ul li a:hover {
 .blog-post h3 {
     font-size: 1.2rem; /* Adjust title size */
     font-weight: bold;
-    color: #333;
+    color: var(--ink);
     margin-top: 0; /* Remove extra spacing above the title */
     margin-left: 15px;
     margin-bottom: 0; /* Add consistent spacing below the title */
@@ -726,7 +648,7 @@ nav ul li a:hover {
 
 .blog-post p {
     padding: 0 15px 15px;
-    color: #666;
+    color: var(--sub);
     line-height: 1.5;
 }
 
@@ -734,7 +656,7 @@ nav ul li a:hover {
     display: inline-block;
     margin: 0 15px 15px;
     padding: 10px 15px;
-    background-color: #007bff;
+    background-color: var(--fill);
     color: #fff;
     text-decoration: none;
     border-radius: 5px;
@@ -742,7 +664,7 @@ nav ul li a:hover {
 }
 
 .blog-post a:hover {
-    background-color: #0056b3;
+    background-color: var(--base);
 }
 
 /* Contact Section */
@@ -792,7 +714,7 @@ nav ul li a:hover {
 
 .lincoln-images {
     padding: 30px 0;
-    background-color: #f9f9f9;
+    background-color: var(--soft);
     text-align: center;
     margin: 10px;
 }
@@ -810,7 +732,7 @@ nav ul li a:hover {
 
 .image-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); /* Responsive grid */
     gap: 10px; /* Add spacing between images */
 }
 
@@ -823,7 +745,7 @@ nav ul li a:hover {
 
 /* Footer */
 footer {
-    background-color: #333;
+    background-color: var(--nav);
     color: #fff;
     text-align: center;
     padding: 20px 0;
@@ -843,12 +765,12 @@ footer .container {
 
 .social-links a {
     font-size: 1.8rem;
-    color: #007bff;
+    color: var(--accent);
     transition: color 0.3s ease, transform 0.5s ease;
 }
 
 .social-links a:hover {
-    color: #0056b3;
+    color: var(--accent);
     transform: scale(1.3);
 }
 
@@ -861,7 +783,7 @@ footer .container {
     width: 100%;
     border-collapse: collapse;
     margin-top: 1rem;
-    background-color: #ffffff;
+    background-color: var(--card);
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     border-radius: 10px;
     overflow: hidden;
@@ -870,16 +792,16 @@ footer .container {
 .stack-table th, .stack-table td {
     padding: 12px 15px;
     text-align: left;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid var(--line);
 }
 
 .stack-table th {
-    background-color: #f4f4f4;
-    color: #333;
+    background-color: var(--soft);
+    color: var(--ink);
 }
 
 .stack-table tr:hover {
-    background-color: #f9f9f9;
+    background-color: var(--soft);
 }
 
 .my-stack-grid .stat-item {
@@ -887,11 +809,11 @@ footer .container {
 }
 
 .stat-item .fa-solid {
-    color: #007bff;
+    color: var(--accent);
 }
 
 .my-stack-stats {
-    background: #fff;
+    background: var(--card);
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
@@ -899,7 +821,7 @@ footer .container {
 
 .my-stack-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     gap: 40px;
     margin-left: 40px;
     margin-right: 40px;
@@ -928,18 +850,18 @@ footer .container {
 .under-development {
     padding: 60px 0;
     text-align: center;
-    background-color: #f9f9f9;
+    background-color: var(--soft);
 }
 
 .under-development h2 {
     font-size: 2rem;
-    color: #222;
+    color: var(--ink);
     margin-bottom: 20px;
 }
 
 .under-development p {
     font-size: 1.2rem;
-    color: #666;
+    color: var(--sub);
     margin-bottom: 20px;
 }
 
@@ -949,47 +871,9 @@ footer .container {
         padding: 15px;
     }
 
-    header .container {
-        flex-direction: column; /* Stack items vertically */
-        align-items: center; /* Center items horizontally */
-        text-align: center; /* Center text for nav links */
-    }
-
     .logo {
         margin-bottom: 20px; /* Add spacing below the logo */
         margin-left: auto;
-    }
-
-    header {
-        margin: 14px auto;
-        border-radius: 22px;
-        padding: 0 8px;
-    }
-
-    .nav-container {
-        min-height: auto;
-        padding: 10px 8px;
-    }
-
-    nav ul {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 6px 14px;
-        padding: 0;
-        margin: 0;
-    }
-
-    nav ul li {
-        font-size: 1rem;
-        margin-left: 0;
-        margin-bottom: 0;
-    }
-
-    nav ul li a {
-        padding: 4px 6px;
-        display: inline-block;
     }
 
     .hero .container,
@@ -1055,7 +939,7 @@ footer .container {
     }
 
     .experience-header h1 {
-        font-size: 1.85rem;
+        font-size: clamp(1.3rem, 7.2vw, 1.85rem);
         white-space: nowrap;
         margin: 0;
     }
@@ -1073,4 +957,15 @@ footer .container {
         width: 100%;
         max-width: 340px;
     }
+}
+@media (max-width: 420px) {
+    .hero-actions { gap: 8px; }
+    .hero-actions a { padding: 9px 12px; font-size: 0.9rem; }
+    .experience-header .button { padding: 8px 10px; }
+}
+
+@media (max-width: 768px) {
+    .home-hero { padding-top: 24px; }
+    .home-hero h1 { font-size: clamp(1.65rem, 8.5vw, 2.5rem); }
+    .home-hero h2 { font-size: clamp(1.45rem, 7vw, 2rem); }
 }

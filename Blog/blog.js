@@ -1,201 +1,143 @@
 const BLOG_TAGS = [
-  'All',
-  'Rampart',
-  'Undercroft',
-  'Everstead',
-  'Warforged',
-  'Agent OS'
+  "All",
+  "Rampart",
+  "Undercroft",
+  "Everstead",
+  "Warforged",
+  "Agent OS",
 ];
 
 const BLOG_POSTS = [
   {
-    date: 'Dec 20, 2026',
-    title: 'Getting Rampart Ready for Browser, Mobile, and Steam',
-    tags: ['Rampart', 'Undercroft'],
-    icon: 'fa-solid fa-chess-rook',
-    gradient: 'linear-gradient(135deg, #1d4ed8, #0f172a)',
+    date: "Dec 20, 2026",
+    title: "Getting Rampart Ready for Browser, Mobile, and Steam",
+    tags: ["Rampart", "Undercroft"],
+    art: "rampart",
+    headings: ["Why start with a castle?", "Where you\u2019ll be able to play"],
+    caption: "Rampart castle above a river at sunset",
+    slug: "rampart",
     excerpt:
-      'Building a free castle-defense game on my custom C++20 engine to validate Undercroft end-to-end before Everstead.',
+      "Building a free castle-defense game on my custom C++20 engine to validate Undercroft end-to-end before Everstead.",
     body: [
-      'Rampart is the first game I am building on the Undercroft engine. Keeping the scope focused on a tight castle-defense loop lets me prove rendering, audio, input, and packaging end-to-end.',
-      'My goal is to make Rampart playable right here on my portfolio website via WebAssembly, alongside free releases on Google Play and Steam.'
-    ]
+      "Rampart is the first game I am building on the Undercroft engine. Keeping the scope focused on a tight castle-defense loop lets me prove rendering, audio, input, and packaging end-to-end.",
+      "My goal is to make Rampart playable right here on my portfolio website via WebAssembly, alongside free releases on Google Play and Steam.",
+    ],
   },
   {
-    date: 'Dec 13, 2026',
-    title: 'Designing a PR-Gated Weekly AI Devlog with Agent OS',
-    tags: ['Agent OS'],
-    icon: 'fa-solid fa-robot',
-    gradient: 'linear-gradient(135deg, #2563eb, #1e1b4b)',
+    date: "Dec 13, 2026",
+    title: "Designing a PR-Gated Weekly AI Devlog with Agent OS",
+    tags: ["Agent OS"],
+    art: "agentos",
+    headings: [
+      "Why my portfolio falls behind",
+      "How I plan to review each draft",
+    ],
+    caption: "Agent OS terminal in a server room",
+    slug: "weekly-devlog",
     excerpt:
-      'How I am setting up my homelab AI control plane to summarize each week of merged PRs into a reviewed blog post.',
+      "How I am setting up my homelab AI control plane to summarize each week of merged PRs into a reviewed blog post.",
     body: [
-      'Most of my 2026 software projects live in private repositories, which makes it easy for my public portfolio to fall behind my actual work.',
-      'The solution is a weekly automation that reads merged PR summaries, filters out private implementation details, and opens a Pull Request against this website so I can review every word before it goes live.'
-    ]
+      "Most of my 2026 software projects live in private repositories, which makes it easy for my public portfolio to fall behind my actual work.",
+      "The solution is a weekly automation that reads merged PR summaries, filters out private implementation details, and opens a Pull Request against this website so I can review every word before it goes live.",
+    ],
   },
   {
-    date: 'Dec 6, 2026',
-    title: 'Why Everstead Comes Before Warforged on My Game Roadmap',
-    tags: ['Everstead', 'Warforged'],
-    icon: 'fa-solid fa-tree',
-    gradient: 'linear-gradient(135deg, #0f766e, #1e3a5f)',
+    date: "Dec 6, 2026",
+    title: "Why Everstead Comes Before Warforged on My Game Roadmap",
+    tags: ["Everstead", "Warforged"],
+    art: "everstead",
+    headings: [
+      "Two different kinds of RPG",
+      "Why I\u2019m starting with Everstead",
+    ],
+    caption: "A cabin in the Everstead woods",
+    slug: "everstead",
     excerpt:
-      'Comparing a solo-MMO third-person fantasy life-sim against a fixed-camera narrative ARPG as a solo developer.',
+      "Comparing a solo-MMO third-person fantasy life-sim against a fixed-camera narrative ARPG as a solo developer.",
     body: [
-      'Everstead is my dream third-person fantasy life-sim RPG, while Warforged is a more narrative-driven Diablo-style ARPG.',
-      'Putting Everstead right after Rampart keeps motivation high and lets me ship a focused Steam Early Access slice before tackling Warforged’s full story arc.'
-    ]
+      "Everstead is my dream third-person fantasy life-sim RPG, while Warforged is a more narrative-driven Diablo-style ARPG.",
+      "Putting Everstead right after Rampart keeps motivation high and lets me ship a focused Steam Early Access slice before tackling Warforged’s full story arc.",
+    ],
   },
   {
-    date: 'Nov 29, 2026',
-    title: 'Hard 60 FPS and Asset Provenance in the Undercroft Engine',
-    tags: ['Undercroft'],
-    icon: 'fa-solid fa-gears',
-    gradient: 'linear-gradient(135deg, #0369a1, #1e293b)',
+    date: "Nov 29, 2026",
+    title: "Hard 60 FPS and Asset Provenance in the Undercroft Engine",
+    tags: ["Undercroft"],
+    art: "undercroft",
+    headings: ["What I want from the engine", "Tracking every asset"],
+    caption: "Undercroft wireframe landscape",
+    slug: "undercroft",
     excerpt:
-      'Building a lean C++20 engine with a deterministic 60 Hz loop, ImGui visual editor, and clean asset tracking.',
+      "Building a lean C++20 engine with a deterministic 60 Hz loop, ImGui visual editor, and clean asset tracking.",
     body: [
-      'Undercroft is built around three pillars: hard 60 FPS on modest hardware, sharp visual clarity, and no perceptible load screens.',
-      'Inside the editor, I am also designing Undercroft Studio workflows that keep every asset cleanly documented and Steam-ready.'
-    ]
-  }
+      "Undercroft is built around three pillars: hard 60 FPS on modest hardware, sharp visual clarity, and no perceptible load screens.",
+      "Inside the editor, I am also designing Undercroft Studio workflows that keep every asset cleanly documented and Steam-ready.",
+    ],
+  },
 ];
 
-function getInitialTag() {
-  const params = new URLSearchParams(window.location.search);
-  const requested = params.get('tag');
-  if (requested && BLOG_TAGS.includes(requested)) {
-    return requested;
-  }
-  return 'All';
-}
+const main = document.querySelector("main");
+const params = new URLSearchParams(location.search);
+const currentTag = BLOG_TAGS.find((tag) => tag === params.get("tag")) || "All";
+const filterUrl = (t) =>
+  t === "All" ? "blog.html" : "?tag=" + encodeURIComponent(t);
+const pic = (i) =>
+  '<div role="img" aria-label="' +
+  BLOG_POSTS[i].caption +
+  '" class="cover banner-' +
+  BLOG_POSTS[i].art +
+  '"></div>';
+const link = (i) =>
+  "?post=" +
+  BLOG_POSTS[i].slug +
+  (currentTag === "All" ? "" : "&tag=" + encodeURIComponent(currentTag));
+const tags = (p) =>
+  '<div class="tags">' +
+  p.tags
+    .map((t) => '<a href="' + filterUrl(t) + '">' + t + "</a>")
+    .join(" / ") +
+  "</div>";
+const info = (p, by = false) =>
+  "<div class=info>" +
+  (by ? "Nathan Kernan · " : "") +
+  p.date +
+  " <span>·</span> 1 min read</div>";
+const button = (i) =>
+  '<a class=cta href="' +
+  link(i) +
+  '" aria-label="Read more about ' +
+  BLOG_POSTS[i].title +
+  '">Read More <span>→</span></a>';
 
-let activeTag = getInitialTag();
-
-function setTag(tag) {
-  activeTag = tag;
-  const url = new URL(window.location.href);
-  if (tag === 'All') {
-    url.searchParams.delete('tag');
+function render() {
+  let i = BLOG_POSTS.findIndex((post) => post.slug === params.get("post")),
+    p = BLOG_POSTS[i];
+  if (p) {
+    let next = (i + 1) % BLOG_POSTS.length;
+    main.innerHTML = `<article><a class=back href="${filterUrl(currentTag)}">← Back to ${currentTag === "All" ? "Dev Blog" : currentTag + " posts"}</a>${tags(p)}<h1>${p.title}</h1>${info(p, true)}${pic(i)}<small>Concept illustration · ${BLOG_POSTS[i].caption}</small><div class=prose><p class=intro>${p.excerpt}</p>${p.body.map((s, k) => "<h2>" + p.headings[k] + "</h2><p>" + s + "</p>").join("")}<h2 class=line>Read next</h2>${tags(BLOG_POSTS[next])}<h3><a href="${link(next)}">${BLOG_POSTS[next].title} →</a></h3></div></article>`;
+    document.title = p.title + " • Nathan Kernan";
   } else {
-    url.searchParams.set('tag', tag);
-  }
-  window.history.replaceState({}, '', url);
-  renderBlog();
-}
-
-function renderBlog() {
-  const bar = document.getElementById('tag-filter-bar');
-  const grid = document.getElementById('blog-grid');
-
-  bar.innerHTML = BLOG_TAGS.map((tag) => {
-    const activeClass = tag === activeTag ? ' active' : '';
-    return `<button type="button" class="tag-pill${activeClass}" data-tag="${tag}"># ${tag}</button>`;
-  }).join('');
-
-  bar.querySelectorAll('.tag-pill').forEach((btn) => {
-    btn.addEventListener('click', () => setTag(btn.dataset.tag));
-  });
-
-  const filtered = activeTag === 'All'
-    ? BLOG_POSTS
-    : BLOG_POSTS.filter((post) => post.tags.includes(activeTag));
-
-  grid.innerHTML = filtered.map((post) => {
-    const index = BLOG_POSTS.indexOf(post);
-    const media = post.image
-      ? `<img src="${post.image}" alt="${post.imageAlt || post.title}">`
-      : `<div class="blog-thumb" style="background: ${post.gradient};"><i class="${post.icon}"></i></div>`;
-
-    const tagsHtml = post.tags
-      .map((tag) => `<button type="button" class="blog-tag-chip" data-tag="${tag}">#${tag}</button>`)
-      .join('');
-
-    return `
-      <article class="blog-post">
-        <div class="date-badge">${post.date}</div>
-        ${media}
-        <div class="blog-tags-row">${tagsHtml}</div>
-        <h3>${post.title}</h3>
-        <p>${post.excerpt}</p>
-        <button type="button" class="read-more-btn" data-index="${index}">Read More</button>
-      </article>
-    `;
-  }).join('');
-
-  grid.querySelectorAll('.blog-tag-chip').forEach((chip) => {
-    chip.addEventListener('click', () => setTag(chip.dataset.tag));
-  });
-
-  grid.querySelectorAll('.read-more-btn').forEach((btn) => {
-    btn.addEventListener('click', () => openModal(Number(btn.dataset.index)));
-  });
-}
-
-let lastFocusedElement = null;
-
-function openModal(index) {
-  const post = BLOG_POSTS[index];
-  if (!post) return;
-
-  lastFocusedElement = document.activeElement;
-  const modal = document.getElementById('blog-modal');
-  const closeBtn = document.getElementById('blog-modal-close');
-  document.getElementById('blog-modal-meta').textContent =
-    `${post.date} · ${post.tags.map((t) => `#${t}`).join(' ')}`;
-  document.getElementById('blog-modal-title').textContent = post.title;
-  document.getElementById('blog-modal-body').innerHTML = post.body
-    .map((paragraph) => `<p>${paragraph}</p>`)
-    .join('');
-
-  modal.classList.add('open');
-  modal.setAttribute('aria-hidden', 'false');
-  closeBtn.focus();
-}
-
-function closeModal() {
-  const modal = document.getElementById('blog-modal');
-  if (!modal.classList.contains('open')) return;
-  modal.classList.remove('open');
-  modal.setAttribute('aria-hidden', 'true');
-  if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
-    lastFocusedElement.focus();
-  }
-  lastFocusedElement = null;
-}
-
-function trapModalFocus(event) {
-  const modal = document.getElementById('blog-modal');
-  if (!modal.classList.contains('open') || event.key !== 'Tab') return;
-
-  const focusable = modal.querySelectorAll(
-    'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
-  );
-  if (focusable.length === 0) return;
-
-  const first = focusable[0];
-  const last = focusable[focusable.length - 1];
-  if (event.shiftKey) {
-    if (document.activeElement === first || !modal.contains(document.activeElement)) {
-      event.preventDefault();
-      last.focus();
-    }
-  } else if (document.activeElement === last || !modal.contains(document.activeElement)) {
-    event.preventDefault();
-    first.focus();
+    let list = BLOG_POSTS.map((p, i) => i).filter(
+      (i) => currentTag === "All" || BLOG_POSTS[i].tags.includes(currentTag),
+    );
+    i = list.shift();
+    p = BLOG_POSTS[i];
+    main.innerHTML = `<div class=row><h1>My <em>Dev Blog</em></h1><div class=filters role=group aria-label="Filter by project">${BLOG_TAGS.map((t) => '<a href="' + filterUrl(t) + '"' + (t === currentTag ? ' aria-current="true"' : "") + ">" + t + "</a>").join("")}</div></div>
+ <section class="feature ${p.art === "rampart" ? "" : "other"}">${pic(i)}<div class=copy><div class=label>Latest post &nbsp; / &nbsp; ${currentTag === "All" ? p.tags[0] : currentTag}</div><h2><a href="${link(i)}">${p.title}</a></h2>${info(p)}<p>${p.excerpt}</p>${button(i)}</div></section>
+ ${
+   list.length
+     ? "<h2 class=line>Earlier posts</h2><div class=grid>" +
+       list
+         .map((j) => {
+           let q = BLOG_POSTS[j];
+           return `<div class=post><a href="${link(j)}">${pic(j)}</a><section>${tags(q)}<h3><a href="${link(j)}">${q.title}</a></h3>${info(q)}<p>${q.excerpt}</p>${button(j)}</section></div>`;
+         })
+         .join("") +
+       "</div>"
+     : ""
+ }
+ <details><summary>How I plan to write weekly updates with Colossus</summary><p>My plan is to run a local AI model on Colossus, my home server, to draft weekly posts from selected project summaries. I’ll check the details and decide what to publish.</p></details>`;
+    document.title = "Dev Blog • Nathan Kernan";
   }
 }
-
-document.addEventListener('DOMContentLoaded', () => {
-  const modal = document.getElementById('blog-modal');
-  document.getElementById('blog-modal-close').addEventListener('click', closeModal);
-  modal.addEventListener('click', (event) => {
-    if (event.target === modal) closeModal();
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') closeModal();
-    trapModalFocus(event);
-  });
-  renderBlog();
-});
+render();
