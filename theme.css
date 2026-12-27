@@ -243,6 +243,9 @@ footer .social-links a {
 .banner-everstead {
   --art: url("Content/Art/everstead.png");
 }
+:root[data-theme="dark"] .banner-everstead {
+  --art: url("Content/Art/everstead-dark.png");
+}
 .banner-undercroft {
   --art: url("Content/Art/undercroft.png");
 }
