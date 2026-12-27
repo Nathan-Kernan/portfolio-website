@@ -27,7 +27,7 @@ body {
 
 hr {
     border: none;
-    height: 10px;
+    height: 30px;
     background: var(--fill);
 }
 
