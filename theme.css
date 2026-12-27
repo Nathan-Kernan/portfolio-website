@@ -1,0 +1,274 @@
+:root {
+  --soft: #f3f6fb;
+  color-scheme: light;
+  --paper: #fff;
+  --ink: #101b30;
+  --sub: #526176;
+  --line: #dce3ed;
+  --nav: #09152a;
+  --navaccent: #60b4ff;
+  --mark: var(--navaccent);
+  --heading: var(--accent);
+  --fill: #0669dc;
+  --accent: #0066da;
+  --card: #fff;
+  --base: #00489e;
+  --shade: 6, 18, 46;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --soft: #121214;
+  --paper: #0c0c0e;
+  --ink: #fafafa;
+  --sub: #bbb9bf;
+  --line: #333337;
+  --nav: #050506;
+  --navaccent: #fff;
+  --accent: var(--ink);
+  --fill: #bc000a;
+  --mark: var(--fill);
+  /* Saturated red with 3:1 contrast for large type on charcoal. */
+  --heading: #e0000a;
+  --base: #760007;
+  --card: #171719;
+  --shade: 9, 7, 11;
+}
+:focus-visible {
+  outline: 3px solid #f7a521;
+  outline-offset: 4px;
+}
+.wrap {
+  width: min(1160px, 91%);
+  margin: auto;
+}
+.site-header {
+  font-family: Arial, sans-serif;
+  line-height: 1.3;
+  background: var(--nav);
+  color: white;
+  border-bottom: 1px solid #ffffff14;
+}
+header .wrap,
+nav,
+.brand,
+.theme {
+  display: flex;
+  align-items: center;
+}
+header .wrap {
+  justify-content: space-between;
+}
+header .wrap {
+  height: 76px;
+}
+.brand {
+  gap: 10px;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.65px;
+}
+.brand svg {
+  width: 32px;
+  color: var(--mark);
+}
+nav {
+  gap: 30px;
+  font-size: 15px;
+  font-weight: bold;
+}
+nav a {
+  padding: 12px 0;
+  color: #e4e8ee;
+}
+nav a:hover,
+nav [aria-current] {
+  box-shadow: 0 3px var(--mark);
+}
+.theme {
+  padding: 4px;
+  border-radius: 24px;
+  background: #ffffff10;
+  border: 1px solid #ffffff36;
+}
+.theme button {
+  padding: 7px 11px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 20px;
+  color: #e2e6ef;
+}
+.theme button[aria-pressed="true"] {
+  background: var(--fill);
+  color: white;
+  border-color: var(--fill);
+}
+
+.site-header a {
+  color: inherit;
+  text-decoration: none;
+}
+.site-header nav a {
+  color: #e4e8ee;
+}
+.site-header nav a:is(:hover, [aria-current]) {
+  color: var(--navaccent);
+}
+.theme button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  min-height: 34px;
+  min-width: 60px;
+}
+.theme button:hover {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+.home-about {
+  background: linear-gradient(125deg, var(--base), var(--fill));
+}
+.white-button {
+  background: white;
+  color: var(--base);
+}
+.white-button:hover {
+  background: #eee;
+}
+footer .social-links a {
+  color: var(--mark);
+}
+.social-links a:hover {
+  color: white;
+}
+.project-banner {
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--nav);
+  justify-content: end;
+}
+.project-banner:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(transparent 55%, #000c),
+    var(--art) center/cover;
+  image-rendering: pixelated;
+}
+.project-banner i {
+  display: none;
+}
+.project-banner small {
+  text-shadow: 0 1px 3px black;
+}
+.project-badge {
+  background: #000b;
+}
+#game {
+  text-align: center;
+  padding: 60px 10px;
+}
+#game button {
+  color: white;
+  background: var(--fill);
+  border: none;
+  border-radius: 6px;
+  padding: 1em 2em;
+  cursor: pointer;
+}
+@media (max-width: 990px) {
+  nav {
+    gap: 16px;
+  }
+}
+@media (max-width: 850px) {
+  header .wrap {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 14px 0 10px;
+    gap: 12px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+    font-size: clamp(12px, 3.4vw, 15px);
+  }
+  nav a {
+    padding: 10px 0;
+  }
+}
+@media (max-width: 660px) {
+  .brand {
+    font-size: 17px;
+    gap: 6px;
+  }
+  .brand svg {
+    width: 24px;
+  }
+  .theme button {
+    font-size: 12px;
+    min-width: 48px;
+    padding: 6px;
+  }
+}
+@media (max-width: 359px) {
+  .brand {
+    font-size: 15px;
+  }
+  .theme button {
+    min-width: 42px;
+  }
+}
+.banner-rampart {
+  --art: url("Content/Art/rampart.png");
+}
+:root[data-theme="dark"] .banner-rampart {
+  --art: url("Content/Art/rampart-dark.png");
+}
+.banner-agentos {
+  --art: url("Content/Art/agentos.png");
+}
+:root[data-theme="dark"] .banner-agentos {
+  --art: url("Content/Art/agentos-dark.png");
+}
+.banner-warforged {
+  --art: url("Content/Art/warforged.png");
+}
+:root[data-theme="dark"] .banner-warforged {
+  --art: url("Content/Art/warforged-dark.png");
+}
+.banner-everstead {
+  --art: url("Content/Art/everstead.png");
+}
+:root[data-theme="dark"] .banner-everstead {
+  --art: url("Content/Art/everstead-dark.png");
+}
+.banner-undercroft {
+  --art: url("Content/Art/undercroft.png");
+}
+:root[data-theme="dark"] .banner-undercroft {
+  --art: url("Content/Art/undercroft-dark.png");
+}
+.cover {
+  background-image: var(--art);
+}
+@media (min-width: 769px) {
+  .container {
+    width: min(1160px, 91%);
+  }
+}
+
+:root[data-theme="dark"]
+  :is(.experience-icon, .stat-item, .education-work-table)
+  i:not(.button i) {
+  color: var(--fill);
+}
+:root[data-theme="dark"] .button-outline {
+  border-color: var(--fill);
+}
+:root[data-theme="dark"] .view-project-secondary:hover {
+  background: var(--base);
+}

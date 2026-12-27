@@ -6,38 +6,31 @@
     <title>My Projects</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <script src="../theme.js"></script>
+    <link rel="stylesheet" href="../theme.css">
 </head>
 <body>
-    <!-- Header Section -->
-    <div class="header-wrapper">
-        <header>
-            <div class="nav-container">
-                <nav>
-                    <ul>
-                        <li><a href="../index.html">Home</a></li>
-                        <li><a href="../Experience/experience.html">Experience</a></li>
-                        <li><a href="projects.html" class="active">Projects</a></li>
-                        <li><a href="../Blog/blog.html">My Blog</a></li>
-                        <li><a href="../General/about.html">About</a></li>
-                    </ul>
-                </nav>
-                <!--
-                <a href="../General/contact.html" class="nav-button">Contact Me</a>
-                -->
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="../index.html"><svg width="32" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M1 5h6v5h4V2h10v8h4V5h6v10l-3 3v12h-9v-8l-3-3-3 3v8H4V18l-3-3z"/><path fill="#fff" d="M14 6h4v7h-4z"/></svg>Nathan Kernan</a>
+            <nav aria-label="Main">
+                <a href="../index.html">Home</a>
+                <a href="../Experience/experience.html">Experience</a>
+                <a href="../Projects/projects.html" aria-current="page">Projects</a>
+                <a href="../Blog/blog.html">My Blog</a>
+                <a href="../General/about.html">About</a>
+            </nav>
+            <div class="theme" role="group" aria-label="Color theme">
+                <button type="button" data-mode="light">Light</button>
+                <button type="button" data-mode="dark">Dark</button>
             </div>
-        </header>
-        <div class="header-nav">
-            <span class="white-text">
-                <h1>PROJECTS</h1>
-                <p>HOME > PROJECTS</p>
-            </span>
         </div>
-    </div>
+    </header>
 
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
-            <h1>Games &amp; <span class="blue-text">Software</span></h1><br>
+            <h1>Games &amp; <span class="blue-text">Software</span></h1>
             <div class="projects-grid">
                 <div id="rampart" class="project-item">
                     <div class="project-banner banner-rampart">
@@ -68,7 +61,6 @@
                 <div id="warforged" class="project-item">
                     <div class="project-banner banner-warforged">
                         <span class="project-badge">Game #3 · Planned</span>
-                        <i class="fa-solid fa-shield-halved"></i>
                         <small>Fixed-Camera Narrative ARPG</small>
                     </div>
                     <h3>Warforged</h3>
@@ -87,7 +79,7 @@
                     <h3>Undercroft Engine</h3>
                     <p>My personal C++20 game engine and ImGui editor built for hard 60 FPS performance, deterministic 60 Hz simulation, and Lua scripting.</p>
                     <div class="project-card-actions">
-                        <a href="../Blog/blog.html?tag=Undercroft" class="view-project">Engine Devlog &rarr;</a>
+                        <a href="../Blog/blog.html?tag=Undercroft" class="view-project">Undercroft Devlog &rarr;</a>
                     </div>
                 </div>
 
