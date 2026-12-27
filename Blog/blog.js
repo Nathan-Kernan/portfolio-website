@@ -120,13 +120,18 @@ function render() {
     let list = BLOG_POSTS.map((p, i) => i).filter(
       (i) => currentTag === "All" || BLOG_POSTS[i].tags.includes(currentTag),
     );
-    i = list.shift();
+    // Prefer a post about the selected project over newer cross-references.
+    const primary = list.findIndex((j) => BLOG_POSTS[j].tags[0] === currentTag);
+    i = list.splice(Math.max(0, primary), 1)[0];
+    const related =
+      currentTag !== "All" &&
+      list.every((j) => BLOG_POSTS[j].tags[0] !== currentTag);
     p = BLOG_POSTS[i];
     main.innerHTML = `<div class=row><h1>My <em>Dev Blog</em></h1><div class=filters role=group aria-label="Filter by project">${BLOG_TAGS.map((t) => '<a href="' + filterUrl(t) + '"' + (t === currentTag ? ' aria-current="true"' : "") + ">" + t + "</a>").join("")}</div></div>
- <section class="feature ${p.art === "rampart" ? "" : "other"}">${pic(i)}<div class=copy><div class=label>Latest post &nbsp; / &nbsp; ${currentTag === "All" ? p.tags[0] : currentTag}</div><h2><a href="${link(i)}">${p.title}</a></h2>${info(p)}<p>${p.excerpt}</p>${button(i)}</div></section>
+ <section class="feature ${p.art === "rampart" ? "" : "other"}">${pic(i)}<div class=copy><div class=label>${primary > 0 ? "Featured post" : "Latest post"} &nbsp; / &nbsp; ${currentTag === "All" ? p.tags[0] : currentTag}</div><h2><a href="${link(i)}">${p.title}</a></h2>${info(p)}<p>${p.excerpt}</p>${button(i)}</div></section>
  ${
    list.length
-     ? "<h2 class=line>Earlier posts</h2><div class=grid>" +
+     ? `<h2 class=line>${related ? "Related posts" : "Earlier posts"}</h2><div class="grid ${list.length === 1 ? "single" : ""}">` +
        list
          .map((j) => {
            let q = BLOG_POSTS[j];

@@ -51,7 +51,7 @@ body {
 }
 
 .blue-text {
-    color: var(--accent);
+    color: var(--heading);
     font-weight: bold;
 }
 
@@ -72,27 +72,15 @@ h3 {
     margin-top: 40px;
 }
 
-/* Header */
-.header-wrapper {
-    background-color: var(--fill);
-    padding-top: 5px;
-    padding-bottom: 60px;
-}
-
-.header-nav {
-    text-align: center;
-    line-height: 2;
-}
-
 /* Experience Section */
 .experience {
-    padding: 60px 0;
+    padding: 0 0 60px;
     background-color: var(--soft);
 }
 
 .experience-header {
     color: var(--ink);
-    padding: 40px 0;
+    padding: 42px 0 26px;
     position: relative;
     display: flex;
     align-items: center;
@@ -381,7 +369,6 @@ footer .container {
 
     .experience-header {
         padding: 16px 0 20px;
-        justify-content: center;
     }
 
     .experience-header h1 {

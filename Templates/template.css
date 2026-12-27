@@ -69,7 +69,7 @@ body {
 }
 
 .blue-text {
-    color: var(--accent);
+    color: var(--heading);
     font-weight: bold;
 }
 
@@ -93,18 +93,6 @@ h2 {
 h3 {
     font-size: 1.5rem;
     margin-top: 40px;
-}
-
-/* Header */
-.header-wrapper {
-    background-color: var(--fill);
-    padding-top: 5px;
-    padding-bottom: 60px;
-}
-
-.header-nav {
-    text-align: center;
-    line-height: 2;
 }
 
 /* Footer */

@@ -70,7 +70,7 @@ body {
 }
 
 .blue-text {
-    color: var(--accent);
+    color: var(--heading);
     font-weight: bold;
 }
 
@@ -95,23 +95,13 @@ h3 {
     margin-top: 40px;
 }
 
-/* Header */
-.header-wrapper {
-    background-color: var(--fill);
-    padding-top: 5px;
-    padding-bottom: 60px;
-}
-
-.header-nav {
-    text-align: center;
-    line-height: 2;
-}
-
 /* Projects Section */
 .projects {
-    padding: 80px 0;
-    background-color: var(--card);
+    padding: 0 0 60px;
+    background-color: var(--paper);
 }
+
+.projects h1 { padding: 42px 0 26px; }
 
 .projects-grid {
     display: grid;
@@ -271,4 +261,8 @@ footer .container {
     .projects-grid {
         grid-template-columns: 1fr;
     }
+}
+
+@media (max-width: 768px) {
+    .projects h1 { padding: 16px 0 20px; font-size: clamp(1.65rem, 8.4vw, 2rem); }
 }

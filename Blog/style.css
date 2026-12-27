@@ -83,7 +83,7 @@ h1 {
 }
 em {
   font-style: normal;
-  color: var(--accent);
+  color: var(--heading);
 }
 .filters {
   gap: 8px;
@@ -151,7 +151,7 @@ em {
 }
 .label:before {
   content: "";
-  background: currentColor;
+  background: var(--mark);
   width: 25px;
   height: 3px;
 }
@@ -414,5 +414,19 @@ h3 {
   }
   .feature.other:before {
     background: linear-gradient(transparent, rgb(var(--shade)));
+  }
+}
+
+@media (min-width: 661px) {
+  .grid.single {
+    grid-template-columns: 1fr;
+  }
+  .single .post {
+    display: grid;
+    grid-template-columns: 42% 1fr;
+  }
+  .single .cover {
+    height: 100%;
+    aspect-ratio: auto;
   }
 }

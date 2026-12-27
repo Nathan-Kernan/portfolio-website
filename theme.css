@@ -7,6 +7,8 @@
   --line: #dce3ed;
   --nav: #09152a;
   --navaccent: #60b4ff;
+  --mark: var(--navaccent);
+  --heading: var(--accent);
   --fill: #0669dc;
   --accent: #0066da;
   --card: #fff;
@@ -21,9 +23,12 @@
   --sub: #bbb9bf;
   --line: #333337;
   --nav: #050506;
-  --navaccent: #ff5252;
-  --accent: #f94646;
+  --navaccent: #fff;
+  --accent: var(--ink);
   --fill: #a50009;
+  --mark: var(--fill);
+  /* Saturated red with 3:1 contrast for large type on charcoal. */
+  --heading: #cd0009;
   --base: #670006;
   --card: #171719;
   --shade: 9, 7, 11;
@@ -64,7 +69,7 @@ header .wrap {
 }
 .brand svg {
   width: 32px;
-  color: var(--navaccent);
+  color: var(--mark);
 }
 nav {
   gap: 30px;
@@ -77,10 +82,7 @@ nav a {
 }
 nav a:hover,
 nav [aria-current] {
-  color: var(--navaccent);
-}
-nav [aria-current] {
-  box-shadow: 0 3px var(--navaccent);
+  box-shadow: 0 3px var(--mark);
 }
 .theme {
   padding: 4px;
@@ -122,13 +124,6 @@ nav [aria-current] {
 .theme button:hover {
   box-shadow: inset 0 0 0 1px currentColor;
 }
-.header-wrapper {
-  padding: 28px 0;
-  background: linear-gradient(110deg, var(--base), var(--fill));
-}
-.header-nav {
-  line-height: 1.5;
-}
 .home-about {
   background: linear-gradient(125deg, var(--base), var(--fill));
 }
@@ -140,7 +135,7 @@ nav [aria-current] {
   background: #eee;
 }
 footer .social-links a {
-  color: var(--navaccent);
+  color: var(--mark);
 }
 .social-links a:hover {
   color: white;
@@ -258,12 +253,20 @@ footer .social-links a {
 .cover {
   background-image: var(--art);
 }
-.header-nav h1 {
-  margin: 0;
-  overflow-wrap: anywhere;
-}
 @media (min-width: 769px) {
   .container {
     width: min(1160px, 91%);
   }
+}
+
+:root[data-theme="dark"]
+  :is(.experience-icon, .stat-item, .education-work-table)
+  i:not(.button i) {
+  color: var(--fill);
+}
+:root[data-theme="dark"] .button-outline {
+  border-color: var(--fill);
+}
+:root[data-theme="dark"] .view-project-secondary:hover {
+  background: var(--base);
 }
