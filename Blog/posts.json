@@ -1,6 +1,6 @@
 [
   {
-    "title": "Getting Rampart Ready for Browser, Mobile, and Steam",
+    "title": "Getting Rampart Ready for the Browser",
     "tags": [
       "Rampart",
       "Undercroft"
@@ -20,7 +20,7 @@
       {
         "heading": "Where you’ll be able to play",
         "paragraphs": [
-          "My goal is to make Rampart playable right here on my portfolio website via WebAssembly, alongside free releases on Google Play and Steam."
+          "My plan is for Rampart to be a free browser game with no ads."
         ]
       }
     ]
