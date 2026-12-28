@@ -187,23 +187,6 @@ a.experience-item:hover {
     justify-content: center;
 }
 
-.proficiency-dot {
-    display: inline-block;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    margin-right: 8px;
-    vertical-align: middle;
-}
-.proficiency-dot.advanced {
-    background: #28a745;
-}
-.proficiency-dot.intermediate {
-    background: #ffc107;
-}
-.proficiency-dot.beginner {
-    background: #dc3545;
-}
 
 .stat-item {
     text-align: center;
