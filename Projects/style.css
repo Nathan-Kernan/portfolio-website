@@ -280,6 +280,9 @@ footer .container {
     object-fit: contain;
     background: #09152a;
 }
+.project-shot img.tall-shot {
+    aspect-ratio: auto;
+}
 .project-shot figcaption {
     padding: 8px 14px 0;
     font-size: 0.85rem;
