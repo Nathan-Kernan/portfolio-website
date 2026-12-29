@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Getting Rampart Ready for the Browser",
+    "tags": [
+      "Rampart",
+      "Undercroft"
+    ],
+    "art": "rampart",
+    "caption": "Rampart castle above a river at sunset",
+    "slug": "rampart",
+    "excerpt": "Building a free castle-defense game on my custom C++20 engine to validate Undercroft end-to-end before Everstead.",
+    "date": "2026-12-20",
+    "sections": [
+      {
+        "heading": "Why start with a castle?",
+        "paragraphs": [
+          "Rampart is the first game I am building on the Undercroft engine. Keeping the scope focused on a tight castle-defense loop lets me prove rendering, audio, input, and packaging end-to-end."
+        ]
+      },
+      {
+        "heading": "Where you’ll be able to play",
+        "paragraphs": [
+          "My plan is for Rampart to be a free browser game with no ads."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Designing a PR-Gated Weekly AI Devlog with Agent OS",
+    "tags": [
+      "Agent OS"
+    ],
+    "art": "agentos",
+    "caption": "Agent OS terminal in a server room",
+    "slug": "weekly-devlog",
+    "excerpt": "How I am setting up my homelab AI control plane to summarize each week of merged PRs into a reviewed blog post.",
+    "date": "2026-12-13",
+    "sections": [
+      {
+        "heading": "Why my portfolio falls behind",
+        "paragraphs": [
+          "Most of my 2026 software projects live in private repositories, which makes it easy for my public portfolio to fall behind my actual work."
+        ]
+      },
+      {
+        "heading": "How I plan to review each draft",
+        "paragraphs": [
+          "The solution is a weekly automation that reads merged PR summaries, filters out private implementation details, and opens a Pull Request against this website so I can review every word before it goes live."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Why Everstead Comes Before Warforged on My Game Roadmap",
+    "tags": [
+      "Everstead",
+      "Warforged"
+    ],
+    "art": "everstead",
+    "caption": "A cabin in the Everstead woods",
+    "slug": "everstead",
+    "excerpt": "Comparing a solo-MMO third-person fantasy life-sim against a fixed-camera narrative ARPG as a solo developer.",
+    "date": "2026-12-06",
+    "sections": [
+      {
+        "heading": "Two different kinds of RPG",
+        "paragraphs": [
+          "Everstead is my dream third-person fantasy life-sim RPG, while Warforged is a more narrative-driven Diablo-style ARPG."
+        ]
+      },
+      {
+        "heading": "Why I’m starting with Everstead",
+        "paragraphs": [
+          "Putting Everstead right after Rampart keeps motivation high and lets me ship a focused Steam Early Access slice before tackling Warforged’s full story arc."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Hard 60 FPS and Asset Provenance in the Undercroft Engine",
+    "tags": [
+      "Undercroft"
+    ],
+    "art": "undercroft",
+    "caption": "Undercroft wireframe landscape",
+    "slug": "undercroft",
+    "excerpt": "Building a lean C++20 engine with a deterministic 60 Hz loop, ImGui visual editor, and clean asset tracking.",
+    "date": "2026-11-29",
+    "sections": [
+      {
+        "heading": "What I want from the engine",
+        "paragraphs": [
+          "Undercroft is built around three pillars: hard 60 FPS on modest hardware, sharp visual clarity, and no perceptible load screens."
+        ]
+      },
+      {
+        "heading": "Tracking every asset",
+        "paragraphs": [
+          "Inside the editor, I am also designing Undercroft Studio workflows that keep every asset cleanly documented and Steam-ready."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Warforged and the case for fixed heroes",
+    "tags": [
+      "Warforged"
+    ],
+    "art": "warforged",
+    "slug": "warforged",
+    "caption": "A sword beneath an eclipse in the mountains",
+    "excerpt": "Warforged is a planned action RPG for Steam. The idea is to put you in the shoes of heroes whose stories are already in motion.",
+    "sections": [
+      {
+        "heading": "Who are you playing?",
+        "paragraphs": [
+          "The plan for Warforged is to give you a fixed cast of playable heroes. With a known protagonist, I can write encounters around that hero’s history. Imagine how a fight might change if the hero knows the person on the other side."
+        ]
+      },
+      {
+        "heading": "Where it fits on the roadmap",
+        "paragraphs": [
+          "The plan is a fixed-camera action RPG built on Undercroft. Rampart comes first, followed by Everstead. That gives me time to develop the engine before taking on the full story of Warforged."
+        ]
+      }
+    ]
+  }
+]
