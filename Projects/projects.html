@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="../icons.css">
     <script src="../theme.js"></script>
+    <script src="../loops.js" defer></script>
     <link rel="stylesheet" href="../theme.css">
 </head>
 <body>
@@ -47,7 +48,7 @@
             <div class="projects-grid">
                 <div id="rampart" class="project-item">
                     <figure class="project-shot">
-                        <video controls muted loop playsinline preload="none" width="1280" height="720" poster="../Content/Shots/rampart-grab-poster.jpg" aria-label="Clip: a shape is grabbed with the mouse, thrown, and falls"><source src="../Content/Shots/rampart-grab.webm" type="video/webm"><source src="../Content/Shots/rampart-grab.mp4" type="video/mp4"></video>
+                        <video data-loop muted loop playsinline disablepictureinpicture preload="none" width="1280" height="720" poster="../Content/Shots/rampart-grab-poster.jpg" aria-label="Clip: a shape is grabbed with the mouse, thrown, and falls"><source src="../Content/Shots/rampart-grab.webm" type="video/webm"><source src="../Content/Shots/rampart-grab.mp4" type="video/mp4"></video>
                         <figcaption>Real clip from an early test build: grab and throw. Placeholder shapes, no art yet.</figcaption>
                     </figure>
                     <h3>Rampart</h3>
@@ -59,8 +60,8 @@
 
                 <div id="undercroft" class="project-item">
                     <figure class="project-shot">
-                        <a href="../Content/Shots/undercroft-editor.jpg"><img src="../Content/Shots/undercroft-editor.jpg" width="1280" height="800" loading="lazy" alt="The Undercroft editor with a 3D viewport and a console"></a>
-                        <figcaption>The editor running today. Some panels are not built yet.</figcaption>
+                        <video data-loop muted loop playsinline disablepictureinpicture preload="none" width="960" height="540" poster="../Content/Shots/undercroft-editor.jpg" aria-label="Clip: the Undercroft editor with a cube spinning in its 3D viewport"><source src="../Content/Shots/undercroft-spin.webm" type="video/webm"><source src="../Content/Shots/undercroft-spin.mp4" type="video/mp4"></video>
+                        <figcaption>The editor running today, showing its built-in preview scene. Some panels are not built yet.</figcaption>
                     </figure>
                     <h3>Undercroft Engine</h3>
                     <p>My personal C++20 game engine and ImGui editor built for hard 60 FPS performance, deterministic 60 Hz simulation, and Lua scripting.</p>
@@ -71,8 +72,8 @@
 
                 <div id="agent-os" class="project-item">
                     <figure class="project-shot">
-                        <a href="../Content/Shots/agent-os.jpg"><img src="../Content/Shots/agent-os.jpg" width="1280" height="720" loading="lazy" alt="Agent OS chat screen with its welcome message"></a>
-                        <figcaption>Agent OS on a fresh test copy, with none of my data.</figcaption>
+                        <a href="../Content/Shots/agent-os.jpg"><img class="tall-shot" src="../Content/Shots/agent-os.jpg" width="1200" height="1512" loading="lazy" alt="Collage of Agent OS on a phone: a chat with Colossus, with the Lab screens for Projects, AI Dash and Systems"></a>
+                        <figcaption>Agent OS chat and Lab screens, shown with made-up sample data.</figcaption>
                     </figure>
                     <h3>Colossus / Agent OS</h3>
                     <p>Self-hosted multi-agent platform running on Proxmox that automates issue tracking and PR review gates, with weekly devlog drafts planned.</p>
