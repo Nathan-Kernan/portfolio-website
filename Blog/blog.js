@@ -24,7 +24,7 @@ function link(href, cls, ...children) {
   return a;
 }
 const filterUrl = (t) =>
-  t === "All" ? "blog.html" : "?tag=" + encodeURIComponent(t);
+  t === "All" ? "blog" : "?tag=" + encodeURIComponent(t);
 const postUrl = (p) =>
   "?post=" +
   p.slug +
