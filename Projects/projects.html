@@ -44,11 +44,10 @@
             <h1>Games &amp; <span class="blue-text">Software</span></h1>
             <div class="projects-grid">
                 <div id="rampart" class="project-item">
-                    <div class="project-banner banner-rampart">
-                        <span class="project-badge">Game #1 · Free · Planned</span>
-                        <i class="fa-solid fa-chess-rook"></i>
-                        <small>Browser · No ads</small>
-                    </div>
+                    <figure class="project-shot">
+                        <video controls muted loop playsinline preload="none" width="1280" height="720" poster="../Content/Shots/rampart-grab-poster.jpg" aria-label="Clip: a shape is grabbed with the mouse, thrown, and falls"><source src="../Content/Shots/rampart-grab.webm" type="video/webm"><source src="../Content/Shots/rampart-grab.mp4" type="video/mp4"></video>
+                        <figcaption>Real clip from an early test build: grab and throw. Placeholder shapes, no art yet.</figcaption>
+                    </figure>
                     <h3>Rampart</h3>
                     <p>A castle-defense game on Undercroft, planned as a free browser game with no ads.</p>
                     <div class="project-card-actions">
@@ -56,11 +55,35 @@
                     </div>
                 </div>
 
+                <div id="undercroft" class="project-item">
+                    <figure class="project-shot">
+                        <a href="../Content/Shots/undercroft-editor.jpg"><img src="../Content/Shots/undercroft-editor.jpg" width="1280" height="800" loading="lazy" alt="The Undercroft editor with a 3D viewport and a console"></a>
+                        <figcaption>The editor running today. Some panels are not built yet.</figcaption>
+                    </figure>
+                    <h3>Undercroft Engine</h3>
+                    <p>My personal C++20 game engine and ImGui editor built for hard 60 FPS performance, deterministic 60 Hz simulation, and Lua scripting.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=Undercroft" class="view-project">Undercroft Devlog &rarr;</a>
+                    </div>
+                </div>
+
+                <div id="agent-os" class="project-item">
+                    <figure class="project-shot">
+                        <a href="../Content/Shots/agent-os.jpg"><img src="../Content/Shots/agent-os.jpg" width="1280" height="720" loading="lazy" alt="Agent OS chat screen with its welcome message"></a>
+                        <figcaption>Agent OS on a fresh test copy, with none of my data.</figcaption>
+                    </figure>
+                    <h3>Colossus / Agent OS</h3>
+                    <p>Self-hosted multi-agent platform running on Proxmox that automates issue tracking and PR review gates, with weekly devlog drafts planned.</p>
+                    <div class="project-card-actions">
+                        <a href="../Blog/blog.html?tag=Agent+OS" class="view-project">Agent OS Devlog &rarr;</a>
+                    </div>
+                </div>
+
                 <div id="everstead" class="project-item">
                     <div class="project-banner banner-everstead">
                         <span class="project-badge">Game #2 · Dream Project</span>
                         <i class="fa-solid fa-tree"></i>
-                        <small>3rd-Person Fantasy Life-Sim RPG</small>
+                        <small>Concept art · 3rd-Person Fantasy Life-Sim RPG</small>
                     </div>
                     <h3>Everstead</h3>
                     <p>A solo-MMO feeling third-person fantasy life-sim RPG planned for Steam, focusing on exploration, homesteading, and progression.</p>
@@ -72,38 +95,12 @@
                 <div id="warforged" class="project-item">
                     <div class="project-banner banner-warforged">
                         <span class="project-badge">Game #3 · Planned</span>
-                        <small>Fixed-Camera Narrative ARPG</small>
+                        <small>Concept art · Fixed-Camera Narrative ARPG</small>
                     </div>
                     <h3>Warforged</h3>
                     <p>A story-driven Diablo-style action RPG with fixed heroes and a complete narrative arc, planned for Steam.</p>
                     <div class="project-card-actions">
                         <a href="../Blog/blog.html?tag=Warforged" class="view-project">Warforged Devlog &rarr;</a>
-                    </div>
-                </div>
-
-                <div id="undercroft" class="project-item">
-                    <div class="project-banner banner-undercroft">
-                        <span class="project-badge">C++20 · Flecs · Sokol · Jolt</span>
-                        <i class="fa-solid fa-gears"></i>
-                        <small>Custom Engine + Visual Editor</small>
-                    </div>
-                    <h3>Undercroft Engine</h3>
-                    <p>My personal C++20 game engine and ImGui editor built for hard 60 FPS performance, deterministic 60 Hz simulation, and Lua scripting.</p>
-                    <div class="project-card-actions">
-                        <a href="../Blog/blog.html?tag=Undercroft" class="view-project">Undercroft Devlog &rarr;</a>
-                    </div>
-                </div>
-
-                <div id="agent-os" class="project-item">
-                    <div class="project-banner banner-agentos">
-                        <span class="project-badge">Python · FastAPI · SQLite</span>
-                        <i class="fa-solid fa-robot"></i>
-                        <small>AI Orchestration &amp; Homelab</small>
-                    </div>
-                    <h3>Colossus / Agent OS</h3>
-                    <p>Self-hosted multi-agent platform running on Proxmox that automates issue tracking and PR review gates, with weekly devlog drafts planned.</p>
-                    <div class="project-card-actions">
-                        <a href="../Blog/blog.html?tag=Agent+OS" class="view-project">Agent OS Devlog &rarr;</a>
                     </div>
                 </div>
             </div>

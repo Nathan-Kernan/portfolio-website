@@ -266,3 +266,23 @@ footer .container {
 @media (max-width: 768px) {
     .projects h1 { padding: 16px 0 20px; font-size: clamp(1.65rem, 8.4vw, 2rem); }
 }
+
+/* Real pictures of projects */
+.project-shot {
+    margin: 0;
+}
+.project-shot img,
+.project-shot video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #09152a;
+}
+.project-shot figcaption {
+    padding: 8px 14px 0;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    opacity: 0.8;
+}
