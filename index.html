@@ -3,7 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Nathan Kernan, Software Engineer</title>
+    <meta name="description" content="Software engineer at Fiserv, building my own C++20 game engine and games.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nathan Kernan">
+    <meta property="og:title" content="Nathan Kernan, Software Engineer">
+    <meta property="og:description" content="Software engineer at Fiserv, building my own C++20 game engine and games.">
+    <meta property="og:image" content="https://nathankernan.dev/Content/social-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="Content/icon-180.png">
     <link rel="stylesheet" href="style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
     <script src="theme.js"></script>
@@ -17,7 +28,7 @@
                 <a href="index.html" aria-current="page">Home</a>
                 <a href="Experience/experience.html">Experience</a>
                 <a href="Projects/projects.html">Projects</a>
-                <a href="Blog/blog.html">My Blog</a>
+                <a href="Blog/blog.html">Dev Blog</a>
                 <a href="General/about.html">About</a>
             </nav>
             <div class="theme" role="group" aria-label="Color theme">
@@ -28,22 +39,18 @@
     </header>
 
     <section class="home-hero">
-            <div>
-                <h1>Welcome!</h1>
-                <h2>I'm <span class="blue-text">Nathan Kernan</span>,</h2>
-                <h1>Software Engineer</h1>
-                <br>
-                <p> I am currently working in the <strong>financial services</strong> industry at Fiserv as a <strong>Software Engineer</strong>.
-                    Outside of work, I build my own <strong>C++20 game engine (Undercroft)</strong>, indie games, and local <strong>AI automation tools</strong>.
-                </p>
-                <br>
-                <div class="hero-actions">
-                    <a href="mailto:nathankernan@outlook.com" class="button">Let's Talk</a>
-                    <a href="Projects/projects.html" class="button-outline">Projects</a>
-                    <a href="Blog/blog.html" class="button-outline">Dev Blog</a>
+            <div class="hero-text">
+                <div class="hero-who">
+                    <img class="hero-avatar" src="Content/2025YPSummitHeadshot.jpeg" alt="Nathan Kernan">
+                    <p>Software Engineer · Lincoln, NE</p>
                 </div>
-                <br>
-                <br>
+                <h1>I'm building my own <span class="blue-text">C++20 game engine</span>, and games to run on it.</h1>
+                <p class="hero-lead">I'm Nathan Kernan, a software engineer at Fiserv. Outside work I'm building Undercroft, my game engine and its editor.</p>
+                <div class="hero-actions">
+                    <a href="Projects/projects.html" class="button">See the projects</a>
+                    <a href="Content/NKernan_Resume.pdf" class="button-outline" target="_blank">Résumé</a>
+                    <a href="mailto:nathankernan@outlook.com" class="button-outline">Email me</a>
+                </div>
             </div>
             <div class="home-profile-image">
                 <img src="Content/2025YPSummitHeadshot.jpeg" alt="Nathan Kernan">
@@ -96,30 +103,12 @@
     <section class="home-about">
         <div class="container">
             <div class="about-content">
-                <div class="about-image">
-                    <img src="Content/2025YPSummitHeadshot.jpeg" alt="Nathan Kernan">
-                </div>
                 <div class="about-text">
                     <h2>Who is Nathan Kernan?</h2>
                     <p>
                         Born and raised in the <strong>Bay Area</strong>, made my family in <strong>Lincoln, NE</strong>.<br>
-                        I am a passionate developer with a focus on leveraging automation and AI to create efficient and intelligent solutions. 
-                        My mission is to deliver innovative and user-friendly solutions that empower businesses and individuals to achieve their goals.
+                        I'm a software engineer, and I'm building my own game engine and games.
                     </p>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <h3>10+</h3>
-                            <p>Projects Completed</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3>5+</h3>
-                            <p>Industries Covered</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3>3+</h3>
-                            <p>Years of Experience</p>
-                        </div>
-                    </div>
                     <a href="Content/NKernan_Resume.pdf" class="white-button" target="_blank">My Resume &nbsp;<i class="fa-solid fa-download"></i></a>
                 </div>
             </div>
@@ -135,12 +124,12 @@
             <div class="projects-grid">
                 <div class="project-item">
                     <div class="project-banner banner-rampart">
-                        <span class="project-badge">Free Game · Web &amp; Steam</span>
+                        <span class="project-badge">Planned · Free Browser Game</span>
                         <i class="fa-solid fa-chess-rook"></i>
                         <small>Castle Defense · Built on Undercroft</small>
                     </div>
                     <h3>Rampart</h3>
-                    <p>A fast defend-your-castle game built in my custom C++20 engine, planned to be playable right here on my website, Google Play, and Steam.</p>
+                    <p>A castle-defense game on my own C++20 engine, planned as a free browser game with no ads.</p>
                     <div class="project-card-actions">
                         <a href="Projects/projects.html#rampart" class="view-project">Details</a>
                         <a href="Blog/blog.html?tag=Rampart" class="view-project view-project-secondary">Devlog &rarr;</a>
@@ -150,7 +139,7 @@
                     <div class="project-banner banner-undercroft">
                         <span class="project-badge">Custom C++20 Engine</span>
                         <i class="fa-solid fa-gears"></i>
-                        <small>60 FPS Forward Renderer · ImGui Editor</small>
+                        <small>Forward Renderer · ImGui Editor</small>
                     </div>
                     <h3>Undercroft Engine</h3>
                     <p>My personal C++20 game engine and visual editor designed for hard 60 FPS performance, deterministic gameplay, and fantasy RPGs.</p>
