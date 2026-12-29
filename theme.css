@@ -272,3 +272,12 @@ footer .social-links a {
 :root[data-theme="dark"] .view-project-secondary:hover {
   background: var(--base);
 }
+
+/* Visitors who ask for less motion get none (project clips: see loops.js) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

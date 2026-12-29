@@ -237,8 +237,12 @@ a.experience-item:hover {
     margin-top: 20px;
     margin-bottom: 10px;
 }
-.certificate-category h2 {
-    margin-bottom: 16px;
+.certificates-section .certificates-title {
+    font-size: 2.5rem;
+}
+.certificate-category h3 {
+    font-size: 2rem;
+    margin: 0 0 16px;
 }
 .cert-scroll-row {
     display: flex;
@@ -270,6 +274,19 @@ a.experience-item:hover {
 .certificate-thumb:hover {
     transform: scale(1.05);
 }
+.cert-open {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+.cert-open:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: -3px;
+}
 .certificate-thumb img {
     width: 100%;
     height: 100%;
@@ -278,8 +295,15 @@ a.experience-item:hover {
 }
 
 /* Modal Styles */
+.cert-modal[open] {
+    display: flex;
+}
 .cert-modal {
-    display: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    max-width: none;
+    max-height: none;
     position: fixed;
     z-index: 9999;
     left: 0; top: 0;
@@ -297,6 +321,10 @@ a.experience-item:hover {
     box-shadow: 0 4px 24px rgba(0,0,0,0.3);
 }
 .cert-modal-close {
+    background: none;
+    border: 0;
+    padding: 0 8px;
+    line-height: 1.2;
     position: absolute;
     top: 30px;
     right: 50px;
