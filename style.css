@@ -660,7 +660,6 @@ h3 {
 
 /* Contact Section */
 .contact-box {
-    background: url('Content/LincolnNECapital.jpeg') no-repeat center center/cover;
     padding: 60px 0;
     color: #fff; /* Ensure text is readable on the image */
     text-align: center;
