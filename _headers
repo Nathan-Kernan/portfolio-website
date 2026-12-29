@@ -1,0 +1,9 @@
+# Cloudflare Pages reads this file. HTTPS starts with a one-day max-age; raise it once it has run cleanly.
+# No script policy yet: some pages still use inline click handlers.
+/*
+  Strict-Transport-Security: max-age=86400
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
