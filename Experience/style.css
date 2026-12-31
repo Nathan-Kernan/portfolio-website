@@ -125,7 +125,7 @@ a.experience-item:hover {
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
 }
 
-.experience-item h3 {
+.experience-item h2 {
     font-size: 1.5rem;
     font-weight: bold;
     color: var(--ink);
@@ -133,6 +133,7 @@ a.experience-item:hover {
     margin-bottom: 0;
     text-decoration: none;
     padding-bottom: 5px;
+    text-align: left;
 }
 
 .experience-item p {
