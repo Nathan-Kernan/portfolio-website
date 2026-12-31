@@ -137,7 +137,7 @@ h3 {
     border-bottom: 1px solid var(--line);
 }
 
-.project-item h3 {
+.project-item h2 {
     font-size: 1.5rem;
     font-weight: bold;
     color: var(--ink);
@@ -206,7 +206,7 @@ h3 {
 }
 
 
-.project-item h3 {
+.project-item h2 {
     margin: 15px auto 5px;
     display: inline-block;
     padding: 5px 12px;
