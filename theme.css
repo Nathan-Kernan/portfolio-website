@@ -281,3 +281,9 @@ footer .social-links a {
     scroll-behavior: auto !important;
   }
 }
+
+/* The page-not-found message, centred with room around it. */
+main.wrap.not-found {
+    padding: 6rem 1.5rem;
+    text-align: center;
+}
